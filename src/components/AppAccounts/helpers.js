@@ -1,3 +1,5 @@
+import flag from 'cozy-flags'
+
 export const getAppAccountInitials = name => {
   const words = name.replace(/-/g, ' ').split(/\s+/).filter(Boolean)
 
@@ -12,3 +14,7 @@ export const getAppAccountInitials = name => {
 
   return initials.toUpperCase()
 }
+
+export const isAppAccountsPageEnabled = () =>
+  Boolean(flag('settings.applicative-accounts.enabled')) &&
+  !flag('settings.applicative-accounts.url')

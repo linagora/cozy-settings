@@ -25,6 +25,7 @@ import Typography from 'cozy-ui/transpiled/react/Typography'
 
 import styles from '@/components/Sidebar.styl'
 
+import { isAppAccountsPageEnabled } from '@/components/AppAccounts/helpers'
 import { SubscriptionMenuItem } from '@/components/Subscription/SubscriptionMenuItem'
 import { MenuItemAnchor } from '@/components/menu/MenuItemAnchor'
 import { MenuItemButton } from '@/components/menu/MenuItemButton'
@@ -114,7 +115,7 @@ export const Sidebar = (): JSX.Element => {
           icon={Globe}
         />
 
-        {flag('settings.applicative-accounts.enabled') && (
+        {isAppAccountsPageEnabled() && (
           <MenuItemNavLink
             to={routes.appAccounts}
             primary={t('Nav.app_accounts')}

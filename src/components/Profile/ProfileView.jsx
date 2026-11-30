@@ -50,6 +50,9 @@ const ProfileView = ({
   const isApplicativeAccountsEnabled = flag(
     'settings.applicative-accounts.enabled'
   )
+  const applicativeAccountsUrl = flag('settings.applicative-accounts.url')
+  const isApplicativeAccountsSectionShown =
+    Boolean(isApplicativeAccountsEnabled) && Boolean(applicativeAccountsUrl)
   const signupUrl = flag('signup.url')
   const ssoTwoFaUrl = flag('settings.2fa.url')
 
@@ -65,7 +68,9 @@ const ProfileView = ({
         ) : (
           <EmailSection />
         )}
-        {isApplicativeAccountsEnabled && <ApplicativeAccountsSection />}
+        {isApplicativeAccountsSectionShown && (
+          <ApplicativeAccountsSection url={applicativeAccountsUrl} />
+        )}
         {isMatrixEnabled && (
           <MatrixIdSection
             matrixId={instanceData.matrix_id}

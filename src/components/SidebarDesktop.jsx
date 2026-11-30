@@ -37,6 +37,7 @@ import Nav, {
 import Sidebar from 'cozy-ui/transpiled/react/Sidebar'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 
+import { isAppAccountsPageEnabled } from '@/components/AppAccounts/helpers'
 import { usePremium } from '@/components/Premium/PremiumProvider'
 import { routes } from '@/constants/routes'
 import { useLogout } from '@/hooks/useLogout'
@@ -150,7 +151,7 @@ export const SidebarDesktop = () => {
               <NavText>{t('Nav.sessions')}</NavText>
             </NavLink>
           </NavItem>
-          {flag('settings.applicative-accounts.enabled') && (
+          {isAppAccountsPageEnabled() && (
             <NavItem>
               <NavLink to={routes.appAccounts}>
                 <NavIcon icon={ManageAccounts} />
