@@ -1,0 +1,24 @@
+# Decisions
+
+Append only: add new entries at the end, never edit past ones.
+
+## 2026-11-30, [Product] The sign-up app url flag switches application accounts management
+
+- Decision: Settings shows its own application accounts page when `settings.applicative-accounts.enabled` is set and `settings.applicative-accounts.url` is not. While the url is set, the Profile section keeps linking to the sign-up app instead.
+- Decided by: Julien Ficheux, plan of [#927](https://github.com/linagora/cozy-settings/issues/927).
+- Why: SaaS deployments switch from the sign-up app only once the migration of existing accounts is checked, by removing the url flag, with no new flag.
+- Scope: desktop and mobile, menu, routes and Profile page.
+
+## 2026-11-30, [UX] Identity confirmation before creating an application account
+
+- Decision: creating an application account first asks for the instance password through the existing authentication dialog when the instance has one, and skips it otherwise. The check is client-side only.
+- Decided by: Julien Ficheux, plan of [#927](https://github.com/linagora/cozy-settings/issues/927); confirmation for external SSO users is tracked in [#926](https://github.com/linagora/cozy-settings/issues/926).
+- Why: the back-end has no way to check the Twake password yet (open point 3 of the [API contract](https://github.com/linagora/cozy-settings/issues/925#issuecomment-7281193450)).
+- Scope: desktop and mobile, application account creation.
+
+## 2026-11-30, [UX] "Setup Guides" opens the public user guide
+
+- Decision: the "Setup Guides" button opens https://support.twake.app/use-application-accounts-to-sync-mail-contacts-calendars/ in a new tab, the same link for every deployment.
+- Decided by: Julien Ficheux, comment on the [mockup](https://www.figma.com/design/fexd2U5qG4kZZcmWbpWZLs/AdminPanel?node-id=1111-6257).
+- Why: the guide is the reference documentation of the feature.
+- Scope: desktop and mobile, application accounts pages.
