@@ -1,4 +1,11 @@
-import { getAppAccountInitials } from '@/components/AppAccounts/helpers'
+import flag from 'cozy-flags'
+
+import {
+  getAppAccountInitials,
+  isAppAccountsPageEnabled
+} from '@/components/AppAccounts/helpers'
+
+jest.mock('cozy-flags')
 
 describe('getAppAccountInitials', () => {
   it('takes the first two letters of a single-word name', () => {
@@ -16,5 +23,29 @@ describe('getAppAccountInitials', () => {
 
   it('returns no initials for a blank name', () => {
     expect(getAppAccountInitials(' - ')).toBe('')
+  })
+})
+
+const mockFlags = flags => {
+  flag.mockImplementation(name => flags[name] ?? null)
+}
+
+describe('isAppAccountsPageEnabled', () => {
+  it('shows the page when the feature is enabled without a sign-up url', () => {
+    mockFlags({ 'settings.applicative-accounts.enabled': true })
+    expect(isAppAccountsPageEnabled()).toBe(true)
+  })
+
+  it('keeps the sign-up app while its url is set', () => {
+    mockFlags({
+      'settings.applicative-accounts.enabled': true,
+      'settings.applicative-accounts.url': 'https://signup.example.com'
+    })
+    expect(isAppAccountsPageEnabled()).toBe(false)
+  })
+
+  it('hides the page when the feature is disabled', () => {
+    mockFlags({})
+    expect(isAppAccountsPageEnabled()).toBe(false)
   })
 })

@@ -1,15 +1,12 @@
 import React from 'react'
 import { useI18n } from 'twake-i18n'
 
-import flag from 'cozy-flags'
 import Buttons from 'cozy-ui/transpiled/react/Buttons'
 import Stack from 'cozy-ui/transpiled/react/Stack'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 
-const ApplicativeAccountsSection = () => {
+const ApplicativeAccountsSection = ({ url }) => {
   const { t } = useI18n()
-
-  const accountsUrl = flag('settings.applicative-accounts.url')
 
   return (
     <Stack spacing="m">
@@ -24,10 +21,9 @@ const ApplicativeAccountsSection = () => {
         size="medium"
         className="u-mt-half"
         label={t('ProfileView.applicative_accounts.cta')}
-        href={accountsUrl}
+        href={url}
         target="_blank"
         rel="noopener noreferrer"
-        disabled={!accountsUrl}
       />
     </Stack>
   )
