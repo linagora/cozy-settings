@@ -31,7 +31,13 @@ export const App = () => {
     <Layout
       className={classNames({ [styles['Layout--small-view']]: isSmallView })}
     >
-      <BarComponent appNamePrefix={null} />
+      <BarComponent
+        appNamePrefix={null}
+        searchOptions={{
+          enabled: true,
+          stackSearch: flag('cozy.search.stack.enabled')
+        }}
+      />
       {App.renderExtra()}
       <Alerter />
       {isBigView && <SidebarDesktop />}

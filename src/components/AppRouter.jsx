@@ -4,6 +4,7 @@ import { Route, Navigate, Routes, Outlet } from 'react-router-dom'
 
 import { BarRoutes } from 'cozy-bar'
 import flag from 'cozy-flags'
+import { SearchDialog } from 'cozy-search'
 import useBreakpoints from 'cozy-ui/transpiled/react/providers/Breakpoints'
 
 import AppAccountCreation from '@/components/AppAccounts/AppAccountCreation'
@@ -92,6 +93,15 @@ const AppRouter = () => {
       {flag('settings.migration.enabled') && (
         <Route path="/migration" element={<Migration />} />
       )}
+      {/* Before the search route of BarRoutes, which has no options */}
+      <Route
+        path="search"
+        element={
+          <SearchDialog
+            searchOptions={{ stackSearch: flag('cozy.search.stack.enabled') }}
+          />
+        }
+      />
       {BarRoutes.map(BarRoute => BarRoute)}
       <Route
         path="*"
