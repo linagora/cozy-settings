@@ -2,7 +2,7 @@
 import {
   Cloud,
   CloudSync,
-  Contract,
+  ContractPermissions,
   Devices,
   Email,
   Globe,
@@ -187,7 +187,7 @@ export const SidebarDesktop = () => {
               }.pdf`}
               target="_blank"
             >
-              <NavIcon icon={Contract} />
+              <NavIcon icon={ContractPermissions} />
               <NavText className="u-flex-grow-1">
                 {t('Nav.terms_of_service')}
               </NavText>

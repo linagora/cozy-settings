@@ -38,7 +38,9 @@ exports[`AppList should display appName when query has been loaded 1`] = `
             class="MuiListItemSecondaryAction-root"
           >
             <svg
+              aria-hidden="true"
               class="twake-icon u-mr-1"
+              focusable="false"
               height="16"
               style="color: var(--secondaryTextColor);"
               viewBox="0 0 16 16"
@@ -85,7 +87,9 @@ exports[`AppList should display appName when query has been loaded 1`] = `
             class="MuiListItemSecondaryAction-root"
           >
             <svg
+              aria-hidden="true"
               class="twake-icon u-mr-1"
+              focusable="false"
               height="16"
               style="color: var(--secondaryTextColor);"
               viewBox="0 0 16 16"
@@ -145,7 +149,9 @@ exports[`AppList should display sorted app and konnector names when query is not
             class="MuiListItemSecondaryAction-root"
           >
             <svg
+              aria-hidden="true"
               class="twake-icon u-mr-1"
+              focusable="false"
               height="16"
               style="color: var(--secondaryTextColor);"
               viewBox="0 0 16 16"
@@ -192,7 +198,9 @@ exports[`AppList should display sorted app and konnector names when query is not
             class="MuiListItemSecondaryAction-root"
           >
             <svg
+              aria-hidden="true"
               class="twake-icon u-mr-1"
+              focusable="false"
               height="16"
               style="color: var(--secondaryTextColor);"
               viewBox="0 0 16 16"

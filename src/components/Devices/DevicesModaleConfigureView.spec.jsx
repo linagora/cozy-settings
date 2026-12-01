@@ -186,7 +186,7 @@ describe('DevicesModaleConfigureView', () => {
           'Select the folders to synchronize with your computer:'
         )
       ).not.toBeInTheDocument()
-      expect(root.getByRole('progressbar')).toBeVisible()
+      expect(root.getByRole('progressbar', { hidden: true })).toBeVisible()
     })
 
     describe('and the dialog is validated', () => {

@@ -52,7 +52,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                 class="MuiIconButton-label"
               >
                 <svg
+                  aria-hidden="true"
                   class="twake-icon"
+                  focusable="false"
                   height="16"
                   viewBox="0 0 16 16"
                   width="16"
@@ -110,7 +112,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                           value="false"
                         />
                         <svg
+                          aria-hidden="true"
                           class="twake-icon"
+                          focusable="false"
                           height="16"
                           viewBox="0 0 16 16"
                           width="16"
@@ -149,7 +153,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                           value="true"
                         />
                         <svg
+                          aria-hidden="true"
                           class="twake-icon"
+                          focusable="false"
                           height="16"
                           viewBox="0 0 16 16"
                           width="16"
@@ -302,7 +308,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                         style="width: 24px; height: 24px;"
                                       >
                                         <svg
+                                          aria-hidden="true"
                                           class="twake-icon"
+                                          focusable="false"
                                           height="18"
                                           viewBox="0 0 16 16"
                                           width="18"
@@ -327,8 +335,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                               class="styles__img___3sztD u-pr-1"
                             >
                               <svg
+                                aria-hidden="true"
                                 class="twake-icon"
                                 fill="none"
+                                focusable="false"
                                 height="16"
                                 viewBox="0 0 16 14"
                                 width="16"
@@ -430,7 +440,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                         style="width: 24px; height: 24px;"
                                       >
                                         <svg
+                                          aria-hidden="true"
                                           class="twake-icon"
+                                          focusable="false"
                                           height="18"
                                           viewBox="0 0 16 16"
                                           width="18"
@@ -455,8 +467,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                               class="styles__img___3sztD u-pr-1"
                             >
                               <svg
+                                aria-hidden="true"
                                 class="twake-icon"
                                 fill="none"
+                                focusable="false"
                                 height="16"
                                 viewBox="0 0 16 14"
                                 width="16"
@@ -558,7 +572,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                         style="width: 24px; height: 24px;"
                                       >
                                         <svg
+                                          aria-hidden="true"
                                           class="twake-icon"
+                                          focusable="false"
                                           height="18"
                                           viewBox="0 0 16 16"
                                           width="18"
@@ -583,8 +599,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                               class="styles__img___3sztD u-pr-1"
                             >
                               <svg
+                                aria-hidden="true"
                                 class="twake-icon"
                                 fill="none"
+                                focusable="false"
                                 height="16"
                                 viewBox="0 0 16 14"
                                 width="16"
@@ -698,7 +716,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                         style="width: 24px; height: 24px;"
                                       >
                                         <svg
+                                          aria-hidden="true"
                                           class="twake-icon"
+                                          focusable="false"
                                           height="18"
                                           viewBox="0 0 16 16"
                                           width="18"
@@ -723,8 +743,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                               class="styles__img___3sztD u-pr-1"
                             >
                               <svg
+                                aria-hidden="true"
                                 class="twake-icon"
                                 fill="none"
+                                focusable="false"
                                 height="16"
                                 viewBox="0 0 16 14"
                                 width="16"
@@ -837,7 +859,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                           style="width: 24px; height: 24px;"
                                         >
                                           <svg
+                                            aria-hidden="true"
                                             class="twake-icon"
+                                            focusable="false"
                                             height="18"
                                             viewBox="0 0 16 16"
                                             width="18"
@@ -862,8 +886,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                 class="styles__img___3sztD u-pr-1"
                               >
                                 <svg
+                                  aria-hidden="true"
                                   class="twake-icon"
                                   fill="none"
+                                  focusable="false"
                                   height="16"
                                   viewBox="0 0 16 14"
                                   width="16"
@@ -964,7 +990,9 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                             style="width: 24px; height: 24px;"
                                           >
                                             <svg
+                                              aria-hidden="true"
                                               class="twake-icon"
+                                              focusable="false"
                                               height="18"
                                               viewBox="0 0 16 16"
                                               width="18"
@@ -989,8 +1017,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                   class="styles__img___3sztD u-pr-1"
                                 >
                                   <svg
+                                    aria-hidden="true"
                                     class="twake-icon"
                                     fill="none"
+                                    focusable="false"
                                     height="16"
                                     viewBox="0 0 16 14"
                                     width="16"
@@ -1110,8 +1140,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                               class="styles__img___3sztD u-pr-1"
                             >
                               <svg
+                                aria-hidden="true"
                                 class="twake-icon"
                                 fill="none"
+                                focusable="false"
                                 height="16"
                                 viewBox="0 0 16 14"
                                 width="16"
@@ -1241,8 +1273,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                               class="styles__img___3sztD u-pr-1"
                             >
                               <svg
+                                aria-hidden="true"
                                 class="twake-icon"
                                 fill="none"
+                                focusable="false"
                                 height="16"
                                 viewBox="0 0 16 14"
                                 width="16"
@@ -1371,8 +1405,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                 class="styles__img___3sztD u-pr-1"
                               >
                                 <svg
+                                  aria-hidden="true"
                                   class="twake-icon"
                                   fill="none"
+                                  focusable="false"
                                   height="16"
                                   viewBox="0 0 16 14"
                                   width="16"
@@ -1489,8 +1525,10 @@ exports[`DevicesModaleConfigureView when the folders query yields folders with h
                                   class="styles__img___3sztD u-pr-1"
                                 >
                                   <svg
+                                    aria-hidden="true"
                                     class="twake-icon"
                                     fill="none"
+                                    focusable="false"
                                     height="16"
                                     viewBox="0 0 16 14"
                                     width="16"

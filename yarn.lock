@@ -1539,14 +1539,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@linagora/twake-icons@npm:^2.10.0":
-  version: 2.10.0
-  resolution: "@linagora/twake-icons@npm:2.10.0"
+"@linagora/twake-icons@npm:^3.4.0":
+  version: 3.4.0
+  resolution: "@linagora/twake-icons@npm:3.4.0"
   dependencies:
     mime: "npm:4.1.0"
   peerDependencies:
-    react: ^18
-  checksum: 10c0/201f1ebad55defa76c18159a6cd6283638ca4105ffec55e6f97a47e275b3e2d7fa179d85a9c6ff5e6a691e3c4aa21a62f25a519de2280d52a2c8d3df6ef730a4
+    react: ^18 || ^19
+  checksum: 10c0/76b346f790f0b2fb913833a9abbb3f60e6756f4fc0074a7ccdc0b650519598d2fcc9d3446009d6aa8dececc2d842e99d12c9a1086520d010668c4857bdf4f3cb
   languageName: node
   linkType: hard
 
@@ -6262,7 +6262,7 @@ __metadata:
     "@babel/plugin-syntax-import-meta": "npm:7.10.4"
     "@babel/plugin-syntax-top-level-await": "npm:7.14.5"
     "@babel/polyfill": "npm:^7.10.4"
-    "@linagora/twake-icons": "npm:^2.10.0"
+    "@linagora/twake-icons": "npm:^3.4.0"
     "@material-ui/lab": "npm:4.0.0-alpha.61"
     "@rsbuild/core": "npm:~2.2.14"
     "@sentry/integrations": "npm:7.120.4"
@@ -6291,7 +6291,7 @@ __metadata:
     cozy-realtime: "npm:^5.9.4"
     cozy-search: "npm:^3.0.0"
     cozy-stack-client: "npm:^61.0.0"
-    cozy-ui: "npm:^146.5.0"
+    cozy-ui: "npm:^147.0.0"
     cozy-ui-plus: "npm:^15.0.0"
     identity-obj-proxy: "npm:^3.0.0"
     jest: "npm:^30.0.0"
@@ -6361,9 +6361,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-ui@npm:^146.5.0":
-  version: 146.5.0
-  resolution: "cozy-ui@npm:146.5.0"
+"cozy-ui@npm:^147.0.0":
+  version: 147.0.0
+  resolution: "cozy-ui@npm:147.0.0"
   dependencies:
     "@babel/runtime": "npm:^7.3.4"
     "@date-io/date-fns": "npm:1"
@@ -6395,13 +6395,11 @@ __metadata:
     cozy-device-helper: ">=2.0.0"
     cozy-intent: ">=2.29.1"
     react: ^16 || ^17 || ^18
-    react-dnd: ^16.0.1
-    react-dnd-html5-backend: ^16.0.1
     react-dom: ^16 || ^17 || ^18
     twake-i18n: ">=0.3.0"
   bin:
     rsg-screenshots: scripts/screenshots.js
-  checksum: 10c0/1a1d29ca5a7f0a2199e2370ab2ce058a9fa11b28c34de421793db9600b785eea038166ef4f3994fadf33bcf2809aed5c7c56b853b683a86184e4087ff9f34409
+  checksum: 10c0/340c50ff564f50a490c230a4f93f1dcefe35d8f93766b7120bd691cf09cc970d9f2ddbf3a0b876628148f07031146b8bb4b7b9ebac1fc557275ef771d33a6858
   languageName: node
   linkType: hard
 
