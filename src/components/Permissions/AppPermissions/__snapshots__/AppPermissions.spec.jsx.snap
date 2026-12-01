@@ -19,7 +19,9 @@ exports[`AppPermissions should display slugName when query has been loaded 1`] =
             style="width: 48px;"
           >
             <svg
+              aria-hidden="true"
               class="twake-icon styles__c-app-icon___2W1cp styles__c-app-icon-default___1Bus5"
+              focusable="false"
               height="100%"
               style="fill: var(--coolGrey);"
               viewBox="0 0 15 16"

@@ -53,7 +53,7 @@
     "typescript": "5.5.2"
   },
   "dependencies": {
-    "@linagora/twake-icons": "^2.10.0",
+    "@linagora/twake-icons": "^3.4.0",
     "@material-ui/lab": "4.0.0-alpha.61",
     "@sentry/integrations": "7.120.4",
     "@sentry/react": "7.120.4",
@@ -70,7 +70,7 @@
     "cozy-realtime": "^5.9.4",
     "cozy-search": "^3.0.0",
     "cozy-stack-client": "^61.0.0",
-    "cozy-ui": "^146.5.0",
+    "cozy-ui": "^147.0.0",
     "cozy-ui-plus": "^15.0.0",
     "identity-obj-proxy": "^3.0.0",
     "lottie-react": "^2.4.1",

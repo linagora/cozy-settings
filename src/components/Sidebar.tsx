@@ -1,6 +1,6 @@
 import {
   CloudSync,
-  Contract,
+  ContractPermissions,
   Devices,
   Email,
   Globe,
@@ -142,7 +142,7 @@ export const Sidebar = (): JSX.Element => {
             instance.data.tos ? `-${instance.data.tos}` : '-201711'
           }.pdf`}
           target="_blank"
-          icon={Contract}
+          icon={ContractPermissions}
         />
         <MenuItemButton
           primary={t('Nav.primary_logout')}
