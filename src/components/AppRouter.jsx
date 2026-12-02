@@ -6,6 +6,8 @@ import { BarRoutes } from 'cozy-bar'
 import flag from 'cozy-flags'
 import useBreakpoints from 'cozy-ui/transpiled/react/providers/Breakpoints'
 
+import AppAccountCreation from '@/components/AppAccounts/AppAccountCreation'
+import AppAccounts from '@/components/AppAccounts/AppAccounts'
 import { DeleteAccount } from '@/components/DeleteAccount'
 import ChangeEmail from '@/components/Email/ChangeEmail'
 import { Migration } from '@/components/Migration/Migration'
@@ -52,6 +54,16 @@ const AppRouter = () => {
       <Route path="/connectedDevices/*" element={<Devices />} />
       <Route path="/connectedDevices/:deviceId" element={<Devices />} />
       <Route path="/sessions" element={<Sessions />} />
+      {flag('settings.applicative-accounts.enabled') && (
+        <>
+          <Route path={routes.appAccounts} element={<AppAccounts />} />
+          <Route path={routes.appAccountsServers} element={<AppAccounts />} />
+          <Route
+            path={`${routes.appAccountsCreation}/*`}
+            element={<AppAccountCreation />}
+          />
+        </>
+      )}
       <Route path="/storage" element={<Storage />} />
       <Route path={routes.lockScreen} element={<LockScreen />} />
       <Route path="/permissions/:page" element={<PermissionsTab />} />
