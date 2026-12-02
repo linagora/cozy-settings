@@ -134,7 +134,8 @@
     "contact_support": "Contattaci",
     "terms_of_service": "Termini di servizio",
     "legal_notice": "Note legali",
-    "migration": "Migrazione"
+    "migration": "Migrazione",
+    "app_accounts": "Account delle app"
   },
   "loading": {
     "loading": "Caricamento"
@@ -730,6 +731,75 @@
     "done": {
       "title": "Migrazione completata!",
       "body": "%{count} file importati correttamente da Nextcloud"
+    }
+  },
+  "AppAccounts": {
+    "title": "Account delle app",
+    "create": "Crea",
+    "cancel": "Annulla",
+    "back": "Indietro",
+    "setup_guides": "Guide alla configurazione",
+    "retry": "Riprova",
+    "list_error": "Impossibile caricare gli account delle app. Riprova più tardi.",
+    "tabs": {
+      "accounts": "Account",
+      "servers": "Impostazioni di connessione"
+    },
+    "accounts": {
+      "title": "Sincronizza con altre app",
+      "description": "Collega Outlook, Thunderbird, Apple Mail o il tuo telefono alla posta, ai calendari e ai contatti Twake. Ogni app ha la propria password, revocabile in qualsiasi momento."
+    },
+    "empty": {
+      "title": "Nessun account di app",
+      "text": "Creane uno per ogni app o dispositivo da collegare."
+    },
+    "item": {
+      "created_at": "creato il %{date}",
+      "last_used_at": "usato %{distance} fa"
+    },
+    "revoke": {
+      "cta": "Revoca",
+      "title": "Revocare «%{name}»?",
+      "description": "L'app verrà disconnessa immediatamente e non potrà più sincronizzare posta, calendari e contatti.",
+      "success": "Accesso di %{name} revocato",
+      "error": "Impossibile revocare l'account dell'app. Riprova."
+    },
+    "creation": {
+      "title": "Crea un account di app",
+      "description": "Una password dedicata per posta, calendari e contatti, senza esporre la tua password Twake.",
+      "name_label": "Scegli un nome",
+      "name_helper": "Solo per te: ti aiuterà a ritrovarlo e a revocarlo.",
+      "submit": "Crea account",
+      "error": "Impossibile creare l'account dell'app. Riprova.",
+      "limit_error": "Hai raggiunto il numero massimo di account delle app. Revocane uno prima di crearne un altro."
+    },
+    "credentials": {
+      "description": "Copia queste informazioni nella tua app. La password viene mostrata una sola volta.",
+      "warning_title": "Questa password non verrà più mostrata",
+      "warning_text": "Assicurati che la tua app sia collegata e funzioni prima di terminare. Se la perdi, revocala e creane una nuova.",
+      "title": "Le tue credenziali",
+      "login": "Email (nome utente)",
+      "password": "Password",
+      "finish": "È collegata, termina"
+    },
+    "servers": {
+      "title": "Impostazioni di connessione",
+      "description": "Da inserire nella tua app se non le rileva automaticamente.",
+      "empty": "Nessuna impostazione di connessione disponibile per questa installazione.",
+      "error": "Impossibile caricare le impostazioni di connessione. Riprova più tardi.",
+      "protocol": {
+        "imap": "IMAP",
+        "smtp": "SMTP",
+        "caldav": "CalDAV",
+        "carddav": "CardDAV"
+      },
+      "host": {
+        "imap": "Server in entrata",
+        "smtp": "Server in uscita"
+      },
+      "port": "Porta",
+      "security": "Sicurezza",
+      "url": "URL del server"
     }
   }
 }

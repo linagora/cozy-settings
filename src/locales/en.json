@@ -134,7 +134,8 @@
     "contact_support": "Contact us",
     "terms_of_service": "Terms of Service",
     "legal_notice": "Legal notice",
-    "migration": "Migration"
+    "migration": "Migration",
+    "app_accounts": "Application accounts"
   },
   "loading": {
     "loading": "Loading"
@@ -730,6 +731,75 @@
     "done": {
       "title": "Migration Complete!",
       "body": "Successfully imported %{count} files from Nextcloud"
+    }
+  },
+  "AppAccounts": {
+    "title": "Application accounts",
+    "create": "Create",
+    "cancel": "Cancel",
+    "back": "Back",
+    "setup_guides": "Setup Guides",
+    "retry": "Try again",
+    "list_error": "Your application accounts could not be loaded. Please try again later.",
+    "tabs": {
+      "accounts": "Accounts",
+      "servers": "Connection settings"
+    },
+    "accounts": {
+      "title": "Sync with other apps",
+      "description": "Connect Outlook, Thunderbird, Apple Mail or your phone to your Twake emails, calendars and contacts. Each app gets its own password, which can be revoked at any time."
+    },
+    "empty": {
+      "title": "No application account",
+      "text": "Create one for each app or device to connect."
+    },
+    "item": {
+      "created_at": "created on %{date}",
+      "last_used_at": "used %{distance} ago"
+    },
+    "revoke": {
+      "cta": "Revoke",
+      "title": "Revoke \"%{name}\"?",
+      "description": "The app will be disconnected immediately and will no longer be able to sync your emails, calendars, and contacts.",
+      "success": "%{name} access revoked",
+      "error": "The application account could not be revoked. Please try again."
+    },
+    "creation": {
+      "title": "Create an application account",
+      "description": "A dedicated password for your emails, calendars, and contacts, without exposing your Twake password.",
+      "name_label": "Choose a name",
+      "name_helper": "Just for you: it will help you find it and revoke it.",
+      "submit": "Create account",
+      "error": "The application account could not be created. Please try again.",
+      "limit_error": "You have reached the maximum number of application accounts. Revoke one before creating another."
+    },
+    "credentials": {
+      "description": "Copy this information into your application. The password is only shown once.",
+      "warning_title": "This password will no longer be displayed",
+      "warning_text": "Make sure your application is connected and working before clicking Done. If lost, revoke it and create a new one.",
+      "title": "Your credentials",
+      "login": "Email (username)",
+      "password": "Password",
+      "finish": "It's connected, finish"
+    },
+    "servers": {
+      "title": "Connection settings",
+      "description": "Enter in your application if it does not detect them automatically.",
+      "empty": "No connection settings are available for this deployment.",
+      "error": "The connection settings could not be loaded. Please try again later.",
+      "protocol": {
+        "imap": "IMAP",
+        "smtp": "SMTP",
+        "caldav": "CalDAV",
+        "carddav": "CardDAV"
+      },
+      "host": {
+        "imap": "Incoming server",
+        "smtp": "Outgoing server"
+      },
+      "port": "Port",
+      "security": "Security",
+      "url": "Server URL"
     }
   }
 }

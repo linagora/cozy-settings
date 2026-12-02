@@ -134,7 +134,8 @@
     "contact_support": "Nous contacter",
     "terms_of_service": "Conditions générales d'utilisation",
     "legal_notice": "Mentions légales",
-    "migration": "Migration"
+    "migration": "Migration",
+    "app_accounts": "Comptes d'application"
   },
   "loading": {
     "loading": "Chargement"
@@ -730,6 +731,75 @@
     "done": {
       "title": "Migration terminée\u00a0!",
       "body": "%{count} fichiers importés avec succès depuis Nextcloud"
+    }
+  },
+  "AppAccounts": {
+    "title": "Comptes d'application",
+    "create": "Créer",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "setup_guides": "Guides de configuration",
+    "retry": "Réessayer",
+    "list_error": "Vos comptes d'application n'ont pas pu être chargés. Veuillez réessayer plus tard.",
+    "tabs": {
+      "accounts": "Comptes",
+      "servers": "Paramètres de connexion"
+    },
+    "accounts": {
+      "title": "Synchroniser avec d'autres applications",
+      "description": "Connectez Outlook, Thunderbird, Apple Mail ou votre téléphone à vos mails, agendas et contacts Twake. Chaque application a son propre mot de passe, révocable à tout moment."
+    },
+    "empty": {
+      "title": "Aucun compte d'application",
+      "text": "Créez-en un pour chaque application ou appareil à connecter."
+    },
+    "item": {
+      "created_at": "créé le %{date}",
+      "last_used_at": "utilisé il y a %{distance}"
+    },
+    "revoke": {
+      "cta": "Révoquer",
+      "title": "Révoquer « %{name} »\u00a0?",
+      "description": "L'application sera déconnectée immédiatement et ne pourra plus synchroniser vos mails, agendas et contacts.",
+      "success": "Accès de %{name} révoqué",
+      "error": "Le compte d'application n'a pas pu être révoqué. Veuillez réessayer."
+    },
+    "creation": {
+      "title": "Créer un compte d'application",
+      "description": "Un mot de passe dédié pour vos mails, agendas et contacts, sans exposer votre mot de passe Twake.",
+      "name_label": "Choisissez un nom",
+      "name_helper": "Juste pour vous\u00a0: il vous aidera à le retrouver et à le révoquer.",
+      "submit": "Créer le compte",
+      "error": "Le compte d'application n'a pas pu être créé. Veuillez réessayer.",
+      "limit_error": "Vous avez atteint le nombre maximum de comptes d'application. Révoquez-en un avant d'en créer un autre."
+    },
+    "credentials": {
+      "description": "Copiez ces informations dans votre application. Le mot de passe n'est affiché qu'une seule fois.",
+      "warning_title": "Ce mot de passe ne sera plus affiché",
+      "warning_text": "Vérifiez que votre application est connectée et fonctionne avant de terminer. En cas de perte, révoquez-le et créez-en un nouveau.",
+      "title": "Vos identifiants",
+      "login": "E-mail (nom d'utilisateur)",
+      "password": "Mot de passe",
+      "finish": "C'est connecté, terminer"
+    },
+    "servers": {
+      "title": "Paramètres de connexion",
+      "description": "À saisir dans votre application si elle ne les détecte pas automatiquement.",
+      "empty": "Aucun paramètre de connexion n'est disponible pour ce déploiement.",
+      "error": "Les paramètres de connexion n'ont pas pu être chargés. Veuillez réessayer plus tard.",
+      "protocol": {
+        "imap": "IMAP",
+        "smtp": "SMTP",
+        "caldav": "CalDAV",
+        "carddav": "CardDAV"
+      },
+      "host": {
+        "imap": "Serveur entrant",
+        "smtp": "Serveur sortant"
+      },
+      "port": "Port",
+      "security": "Sécurité",
+      "url": "URL du serveur"
     }
   }
 }

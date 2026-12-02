@@ -134,7 +134,8 @@
     "contact_support": "Contáctenos",
     "terms_of_service": "Condiciones de servicio",
     "legal_notice": "Aviso legal",
-    "migration": "Migración"
+    "migration": "Migración",
+    "app_accounts": "Cuentas de aplicación"
   },
   "loading": {
     "loading": "Cargando"
@@ -730,6 +731,75 @@
     "done": {
       "title": "¡Migración completada!",
       "body": "%{count} archivos importados correctamente desde Nextcloud"
+    }
+  },
+  "AppAccounts": {
+    "title": "Cuentas de aplicación",
+    "create": "Crear",
+    "cancel": "Cancelar",
+    "back": "Volver",
+    "setup_guides": "Guías de configuración",
+    "retry": "Reintentar",
+    "list_error": "No se han podido cargar sus cuentas de aplicación. Inténtelo de nuevo más tarde.",
+    "tabs": {
+      "accounts": "Cuentas",
+      "servers": "Parámetros de conexión"
+    },
+    "accounts": {
+      "title": "Sincronizar con otras aplicaciones",
+      "description": "Conecte Outlook, Thunderbird, Apple Mail o su teléfono a su correo, sus calendarios y sus contactos de Twake. Cada aplicación tiene su propia contraseña, que puede revocarse en cualquier momento."
+    },
+    "empty": {
+      "title": "Ninguna cuenta de aplicación",
+      "text": "Cree una para cada aplicación o dispositivo que quiera conectar."
+    },
+    "item": {
+      "created_at": "creada el %{date}",
+      "last_used_at": "usada hace %{distance}"
+    },
+    "revoke": {
+      "cta": "Revocar",
+      "title": "¿Revocar «%{name}»?",
+      "description": "La aplicación se desconectará de inmediato y ya no podrá sincronizar su correo, sus calendarios ni sus contactos.",
+      "success": "Acceso de %{name} revocado",
+      "error": "No se ha podido revocar la cuenta de aplicación. Inténtelo de nuevo."
+    },
+    "creation": {
+      "title": "Crear una cuenta de aplicación",
+      "description": "Una contraseña dedicada para su correo, sus calendarios y sus contactos, sin exponer su contraseña de Twake.",
+      "name_label": "Elija un nombre",
+      "name_helper": "Solo para usted: le ayudará a encontrarla y revocarla.",
+      "submit": "Crear la cuenta",
+      "error": "No se ha podido crear la cuenta de aplicación. Inténtelo de nuevo.",
+      "limit_error": "Ha alcanzado el número máximo de cuentas de aplicación. Revoque una antes de crear otra."
+    },
+    "credentials": {
+      "description": "Copie esta información en su aplicación. La contraseña solo se muestra una vez.",
+      "warning_title": "Esta contraseña ya no se mostrará",
+      "warning_text": "Asegúrese de que su aplicación está conectada y funciona antes de terminar. Si la pierde, revóquela y cree una nueva.",
+      "title": "Sus credenciales",
+      "login": "Correo electrónico (nombre de usuario)",
+      "password": "Contraseña",
+      "finish": "Ya está conectada, terminar"
+    },
+    "servers": {
+      "title": "Parámetros de conexión",
+      "description": "Introdúzcalos en su aplicación si no los detecta automáticamente.",
+      "empty": "No hay parámetros de conexión disponibles para este despliegue.",
+      "error": "No se han podido cargar los parámetros de conexión. Inténtelo de nuevo más tarde.",
+      "protocol": {
+        "imap": "IMAP",
+        "smtp": "SMTP",
+        "caldav": "CalDAV",
+        "carddav": "CardDAV"
+      },
+      "host": {
+        "imap": "Servidor entrante",
+        "smtp": "Servidor saliente"
+      },
+      "port": "Puerto",
+      "security": "Seguridad",
+      "url": "URL del servidor"
     }
   }
 }
