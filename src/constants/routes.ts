@@ -1,4 +1,8 @@
 export const routes = {
+  appAccounts: '/app-accounts',
+  appAccountsServers: '/app-accounts/servers',
+  appAccountsCreation: '/app-accounts/new',
+  appAccountsCredentials: '/app-accounts/new/credentials',
   appList: '/permissions/slug',
   connectedDevices: '/connectedDevices',
   dataList: '/permissions/data',
