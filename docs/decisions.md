@@ -22,3 +22,10 @@ Append only: add new entries at the end, never edit past ones.
 - Decided by: Julien Ficheux, comment on the [mockup](https://www.figma.com/design/fexd2U5qG4kZZcmWbpWZLs/AdminPanel?node-id=1111-6257).
 - Why: the guide is the reference documentation of the feature.
 - Scope: desktop and mobile, application accounts pages.
+
+## 2026-12-01, [Product] The connection settings come from a Settings flag
+
+- Decision: the "Connection settings" tab and the credentials page read the server settings from the `settings.applicative-accounts.servers` flag, set per deployment in its context features: `{ "imap": { "host", "port", "security" }, "smtp": { … }, "caldav": { "url" }, "carddav": { "url" } }`. A protocol missing from the flag has no tab.
+- Decided by: Quentin Valmori, [comment on #925](https://github.com/linagora/cozy-settings/issues/925#issuecomment-7306006807).
+- Why: the settings are the same for every user of a deployment, and the stack knows nothing about them.
+- Scope: desktop and mobile, application accounts pages.

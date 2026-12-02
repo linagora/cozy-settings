@@ -786,7 +786,6 @@
       "title": "Connection settings",
       "description": "Enter in your application if it does not detect them automatically.",
       "empty": "No connection settings are available for this deployment.",
-      "error": "The connection settings could not be loaded. Please try again later.",
       "protocol": {
         "imap": "IMAP",
         "smtp": "SMTP",

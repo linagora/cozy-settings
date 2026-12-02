@@ -786,7 +786,6 @@
       "title": "Thông số kết nối",
       "description": "Nhập vào ứng dụng của bạn nếu ứng dụng không tự phát hiện.",
       "empty": "Không có thông số kết nối nào cho bản triển khai này.",
-      "error": "Không thể tải thông số kết nối. Vui lòng thử lại sau.",
       "protocol": {
         "imap": "IMAP",
         "smtp": "SMTP",

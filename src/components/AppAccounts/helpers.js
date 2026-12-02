@@ -1,5 +1,7 @@
 import flag from 'cozy-flags'
 
+const PROTOCOLS = ['imap', 'smtp', 'caldav', 'carddav']
+
 export const getAppAccountInitials = name => {
   const words = name.replace(/-/g, ' ').split(/\s+/).filter(Boolean)
 
@@ -14,6 +16,11 @@ export const getAppAccountInitials = name => {
 
   return initials.toUpperCase()
 }
+
+export const getAppAccountsProtocols = servers =>
+  PROTOCOLS.filter(
+    protocol => servers[protocol]?.host || servers[protocol]?.url
+  )
 
 export const isAppAccountsPageEnabled = () =>
   Boolean(flag('settings.applicative-accounts.enabled')) &&

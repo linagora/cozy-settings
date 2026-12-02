@@ -786,7 +786,6 @@
       "title": "Verbindungseinstellungen",
       "description": "In Ihrer App eingeben, falls sie sie nicht automatisch erkennt.",
       "empty": "Für diese Bereitstellung sind keine Verbindungseinstellungen verfügbar.",
-      "error": "Die Verbindungseinstellungen konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
       "protocol": {
         "imap": "IMAP",
         "smtp": "SMTP",

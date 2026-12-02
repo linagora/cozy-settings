@@ -786,7 +786,6 @@
       "title": "Impostazioni di connessione",
       "description": "Da inserire nella tua app se non le rileva automaticamente.",
       "empty": "Nessuna impostazione di connessione disponibile per questa installazione.",
-      "error": "Impossibile caricare le impostazioni di connessione. Riprova più tardi.",
       "protocol": {
         "imap": "IMAP",
         "smtp": "SMTP",
