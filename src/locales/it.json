@@ -754,8 +754,7 @@
       "text": "Creane uno per ogni app o dispositivo da collegare."
     },
     "item": {
-      "created_at": "creato il %{date}",
-      "last_used_at": "usato %{distance} fa"
+      "created_at": "creato il %{date}"
     },
     "revoke": {
       "cta": "Revoca",
@@ -770,8 +769,7 @@
       "name_label": "Scegli un nome",
       "name_helper": "Solo per te: ti aiuterà a ritrovarlo e a revocarlo.",
       "submit": "Crea account",
-      "error": "Impossibile creare l'account dell'app. Riprova.",
-      "limit_error": "Hai raggiunto il numero massimo di account delle app. Revocane uno prima di crearne un altro."
+      "error": "Impossibile creare l'account dell'app. Riprova."
     },
     "credentials": {
       "description": "Copia queste informazioni nella tua app. La password viene mostrata una sola volta.",

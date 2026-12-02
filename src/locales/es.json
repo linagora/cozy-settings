@@ -754,8 +754,7 @@
       "text": "Cree una para cada aplicación o dispositivo que quiera conectar."
     },
     "item": {
-      "created_at": "creada el %{date}",
-      "last_used_at": "usada hace %{distance}"
+      "created_at": "creada el %{date}"
     },
     "revoke": {
       "cta": "Revocar",
@@ -770,8 +769,7 @@
       "name_label": "Elija un nombre",
       "name_helper": "Solo para usted: le ayudará a encontrarla y revocarla.",
       "submit": "Crear la cuenta",
-      "error": "No se ha podido crear la cuenta de aplicación. Inténtelo de nuevo.",
-      "limit_error": "Ha alcanzado el número máximo de cuentas de aplicación. Revoque una antes de crear otra."
+      "error": "No se ha podido crear la cuenta de aplicación. Inténtelo de nuevo."
     },
     "credentials": {
       "description": "Copie esta información en su aplicación. La contraseña solo se muestra una vez.",
