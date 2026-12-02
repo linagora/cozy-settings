@@ -42,6 +42,7 @@ const OutletWrapper = ({ Component }) => (
 const AppRouter = () => {
   const { isMobile, isTablet } = useBreakpoints()
   const isSmallView = isMobile || isTablet
+  const isStackSearchEnabled = flag('cozy.search.stack.enabled')
 
   return (
     <SentryRoutes>
@@ -97,9 +98,7 @@ const AppRouter = () => {
       <Route
         path="search"
         element={
-          <SearchDialog
-            searchOptions={{ stackSearch: flag('cozy.search.stack.enabled') }}
-          />
+          <SearchDialog searchOptions={{ stackSearch: isStackSearchEnabled }} />
         }
       />
       {BarRoutes.map(BarRoute => BarRoute)}
