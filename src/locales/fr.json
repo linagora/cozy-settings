@@ -786,7 +786,6 @@
       "title": "Paramètres de connexion",
       "description": "À saisir dans votre application si elle ne les détecte pas automatiquement.",
       "empty": "Aucun paramètre de connexion n'est disponible pour ce déploiement.",
-      "error": "Les paramètres de connexion n'ont pas pu être chargés. Veuillez réessayer plus tard.",
       "protocol": {
         "imap": "IMAP",
         "smtp": "SMTP",

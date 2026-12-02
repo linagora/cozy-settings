@@ -9,7 +9,7 @@ import Tabs from 'cozy-ui/transpiled/react/Tabs'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 
 import AppAccountsListWrapper from '@/components/AppAccounts/AppAccountsListWrapper'
-import AppAccountsServersWrapper from '@/components/AppAccounts/AppAccountsServersWrapper'
+import AppAccountsServers from '@/components/AppAccounts/AppAccountsServers'
 import AppAccountsSetupGuidesChip from '@/components/AppAccounts/AppAccountsSetupGuidesChip'
 import Page from '@/components/Page'
 import PageTitle from '@/components/PageTitle'
@@ -66,7 +66,7 @@ const AppAccounts = () => {
           <Typography variant="body1" className="u-mb-1">
             {t('AppAccounts.servers.description')}
           </Typography>
-          <AppAccountsServersWrapper />
+          <AppAccountsServers />
         </>
       ) : (
         <>

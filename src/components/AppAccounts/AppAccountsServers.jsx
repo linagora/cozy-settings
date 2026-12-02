@@ -1,18 +1,19 @@
 import React, { useState } from 'react'
 import { useI18n } from 'twake-i18n'
 
+import flag from 'cozy-flags'
 import Tab from 'cozy-ui/transpiled/react/Tab'
 import Tabs from 'cozy-ui/transpiled/react/Tabs'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 
 import AppAccountsServerSettings from '@/components/AppAccounts/AppAccountsServerSettings'
+import { getAppAccountsProtocols } from '@/components/AppAccounts/helpers'
 
-const PROTOCOLS = ['imap', 'smtp', 'caldav', 'carddav']
-
-const AppAccountsServers = ({ servers }) => {
+const AppAccountsServers = () => {
   const { t } = useI18n()
+  const servers = flag('settings.applicative-accounts.servers') ?? {}
 
-  const protocols = Object.keys(servers).filter(key => PROTOCOLS.includes(key))
+  const protocols = getAppAccountsProtocols(servers)
   const [selectedProtocol, setSelectedProtocol] = useState(protocols[0])
 
   if (protocols.length === 0) {

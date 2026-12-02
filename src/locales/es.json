@@ -786,7 +786,6 @@
       "title": "Parámetros de conexión",
       "description": "Introdúzcalos en su aplicación si no los detecta automáticamente.",
       "empty": "No hay parámetros de conexión disponibles para este despliegue.",
-      "error": "No se han podido cargar los parámetros de conexión. Inténtelo de nuevo más tarde.",
       "protocol": {
         "imap": "IMAP",
         "smtp": "SMTP",

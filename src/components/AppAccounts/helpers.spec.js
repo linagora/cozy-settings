@@ -2,6 +2,7 @@ import flag from 'cozy-flags'
 
 import {
   getAppAccountInitials,
+  getAppAccountsProtocols,
   isAppAccountsPageEnabled
 } from '@/components/AppAccounts/helpers'
 
@@ -23,6 +24,18 @@ describe('getAppAccountInitials', () => {
 
   it('returns no initials for a blank name', () => {
     expect(getAppAccountInitials(' - ')).toBe('')
+  })
+})
+
+describe('getAppAccountsProtocols', () => {
+  it('lists the protocols that have settings, in the order of the tabs', () => {
+    const servers = {
+      caldav: { url: 'https://dav.example.com/calendars/' },
+      carddav: null,
+      imap: { host: 'imap.example.com', port: 993, security: 'SSL/TLS' }
+    }
+
+    expect(getAppAccountsProtocols(servers)).toEqual(['imap', 'caldav'])
   })
 })
 

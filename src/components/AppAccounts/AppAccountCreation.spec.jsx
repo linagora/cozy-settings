@@ -14,10 +14,6 @@ jest.mock('@/components/AppAccounts/appAccountsApi')
 jest.mock('@/hooks/useHasPassword', () => ({
   useHasPassword: () => ({ hasPassword: false, isComputing: false })
 }))
-jest.mock(
-  '@/components/AppAccounts/AppAccountsServersWrapper',
-  () => () => null
-)
 
 const setup = path => {
   window.location.hash = `#${path}`
