@@ -1,5 +1,5 @@
 import React from 'react'
-import { formatLocallyDistanceToNow, useI18n } from 'twake-i18n'
+import { useI18n } from 'twake-i18n'
 
 import Avatar from 'cozy-ui/transpiled/react/Avatar'
 import Buttons from 'cozy-ui/transpiled/react/Buttons'
@@ -17,12 +17,6 @@ const AppAccountItem = ({ appAccount, onRevoke }) => {
         date: f(new Date(appAccount.createdAt), 'P')
       })
     : null
-  const lastUsedAt = appAccount.lastUsedAt
-    ? t('AppAccounts.item.last_used_at', {
-        distance: formatLocallyDistanceToNow(new Date(appAccount.lastUsedAt))
-      })
-    : null
-  const details = [createdAt, lastUsedAt].filter(Boolean).join(' · ')
 
   const initials = getAppAccountInitials(appAccount.name)
 
@@ -31,7 +25,7 @@ const AppAccountItem = ({ appAccount, onRevoke }) => {
       <ListItemIcon>
         <Avatar size="m">{initials}</Avatar>
       </ListItemIcon>
-      <ListItemText primary={appAccount.name} secondary={details} />
+      <ListItemText primary={appAccount.name} secondary={createdAt} />
       <Buttons
         variant="secondary"
         size="small"

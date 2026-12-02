@@ -29,3 +29,17 @@ Append only: add new entries at the end, never edit past ones.
 - Decided by: Quentin Valmori, [comment on #925](https://github.com/linagora/cozy-settings/issues/925#issuecomment-7306006807).
 - Why: the settings are the same for every user of a deployment, and the stack knows nothing about them.
 - Scope: desktop and mobile, application accounts pages.
+
+## 2026-12-01, [Architecture] Settings calls the applicative accounts routes of the stack directly
+
+- Decision: Settings lists, creates and revokes the application accounts with `client.stackClient.fetchJSON` on `/settings/app-accounts`, and keeps them in its own state: no doctype, no cozy-client collection.
+- Decided by: Quentin Valmori, [comment on #925](https://github.com/linagora/cozy-settings/issues/925#issuecomment-7305845734).
+- Why: the accounts belong to LDAP only, and the stack routes are a thin proxy to LDAP-REST.
+- Scope: desktop and mobile, application accounts pages.
+
+## 2026-12-02, [Product] No message for an account limit
+
+- Decision: a failed creation shows the generic error, with no message for a maximum number of accounts. Each deployment sets the LDAP-REST `--max-app-accounts` high enough.
+- Decided by: Julien Ficheux, in an agent session on 2026-12-02 ([#932](https://github.com/linagora/cozy-settings/pull/932)), after decision 1.b of [#925](https://github.com/linagora/cozy-settings/issues/925#issuecomment-7272665512) (no maximum number of accounts).
+- Why: LDAP-REST answers a reached limit with a `400` it shares with other errors, and the product wants no limit.
+- Scope: desktop and mobile, application account creation.

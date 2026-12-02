@@ -754,8 +754,7 @@
       "text": "Create one for each app or device to connect."
     },
     "item": {
-      "created_at": "created on %{date}",
-      "last_used_at": "used %{distance} ago"
+      "created_at": "created on %{date}"
     },
     "revoke": {
       "cta": "Revoke",
@@ -770,8 +769,7 @@
       "name_label": "Choose a name",
       "name_helper": "Just for you: it will help you find it and revoke it.",
       "submit": "Create account",
-      "error": "The application account could not be created. Please try again.",
-      "limit_error": "You have reached the maximum number of application accounts. Revoke one before creating another."
+      "error": "The application account could not be created. Please try again."
     },
     "credentials": {
       "description": "Copy this information into your application. The password is only shown once.",

@@ -54,17 +54,4 @@ describe('AppAccountCreation', () => {
 
     expect(screen.queryByText('Account list')).toBeInTheDocument()
   })
-
-  it('tells the user when the account limit is reached', async () => {
-    createAppAccount.mockRejectedValue({ status: 409 })
-    setup('/app-accounts/new')
-
-    submitName()
-
-    expect(
-      await screen.findByText(
-        'You have reached the maximum number of application accounts. Revoke one before creating another.'
-      )
-    ).toBeInTheDocument()
-  })
 })

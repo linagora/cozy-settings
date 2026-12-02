@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useState } from 'react'
 import { useI18n } from 'twake-i18n'
 
+import { useClient } from 'cozy-client'
 import Buttons from 'cozy-ui/transpiled/react/Buttons'
 import Spinner from 'cozy-ui/transpiled/react/Spinner'
 import Typography from 'cozy-ui/transpiled/react/Typography'
@@ -11,13 +12,14 @@ import logger from '@/lib/logger'
 
 const AppAccountsListWrapper = ({ onCreate }) => {
   const { t } = useI18n()
+  const client = useClient()
   const [appAccounts, setAppAccounts] = useState([])
   const [isLoading, setIsLoading] = useState(true)
   const [isFailed, setIsFailed] = useState(false)
 
   const loadAppAccounts = useCallback(async () => {
     try {
-      setAppAccounts(await fetchAppAccounts())
+      setAppAccounts(await fetchAppAccounts(client))
       setIsFailed(false)
     } catch (error) {
       logger.warn(error)
@@ -25,7 +27,7 @@ const AppAccountsListWrapper = ({ onCreate }) => {
     } finally {
       setIsLoading(false)
     }
-  }, [])
+  }, [client])
 
   useEffect(() => {
     loadAppAccounts()

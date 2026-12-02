@@ -754,8 +754,7 @@
       "text": "Erstellen Sie eines für jede App oder jedes Gerät, das Sie verbinden möchten."
     },
     "item": {
-      "created_at": "erstellt am %{date}",
-      "last_used_at": "vor %{distance} verwendet"
+      "created_at": "erstellt am %{date}"
     },
     "revoke": {
       "cta": "Widerrufen",
@@ -770,8 +769,7 @@
       "name_label": "Namen wählen",
       "name_helper": "Nur für Sie: So finden und widerrufen Sie es später leichter.",
       "submit": "Konto erstellen",
-      "error": "Das App-Konto konnte nicht erstellt werden. Bitte versuchen Sie es erneut.",
-      "limit_error": "Sie haben die maximale Anzahl an App-Konten erreicht. Widerrufen Sie eines, bevor Sie ein neues erstellen."
+      "error": "Das App-Konto konnte nicht erstellt werden. Bitte versuchen Sie es erneut."
     },
     "credentials": {
       "description": "Kopieren Sie diese Angaben in Ihre App. Das Passwort wird nur einmal angezeigt.",

@@ -754,8 +754,7 @@
       "text": "Tạo một tài khoản cho mỗi ứng dụng hoặc thiết bị cần kết nối."
     },
     "item": {
-      "created_at": "tạo ngày %{date}",
-      "last_used_at": "đã dùng %{distance} trước"
+      "created_at": "tạo ngày %{date}"
     },
     "revoke": {
       "cta": "Thu hồi",
@@ -770,8 +769,7 @@
       "name_label": "Chọn tên",
       "name_helper": "Chỉ dành cho bạn: giúp bạn tìm và thu hồi tài khoản sau này.",
       "submit": "Tạo tài khoản",
-      "error": "Không thể tạo tài khoản ứng dụng. Vui lòng thử lại.",
-      "limit_error": "Bạn đã đạt số lượng tài khoản ứng dụng tối đa. Hãy thu hồi một tài khoản trước khi tạo tài khoản mới."
+      "error": "Không thể tạo tài khoản ứng dụng. Vui lòng thử lại."
     },
     "credentials": {
       "description": "Sao chép các thông tin này vào ứng dụng của bạn. Mật khẩu chỉ hiển thị một lần.",

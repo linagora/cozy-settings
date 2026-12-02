@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { useI18n } from 'twake-i18n'
 
+import { useClient } from 'cozy-client'
 import Buttons from 'cozy-ui/transpiled/react/Buttons'
 import TextField from 'cozy-ui/transpiled/react/TextField'
 import { useAlert } from 'cozy-ui/transpiled/react/providers/Alert'
@@ -10,6 +11,7 @@ import logger from '@/lib/logger'
 
 const AppAccountNameForm = ({ onCancel, onCreated }) => {
   const { t } = useI18n()
+  const client = useClient()
   const { showAlert } = useAlert()
   const [name, setName] = useState('')
   const [isCreating, setIsCreating] = useState(false)
@@ -20,15 +22,11 @@ const AppAccountNameForm = ({ onCancel, onCreated }) => {
     event.preventDefault()
     setIsCreating(true)
     try {
-      const credentials = await createAppAccount(trimmedName)
+      const credentials = await createAppAccount(client, trimmedName)
       onCreated(credentials)
     } catch (error) {
       logger.warn(error)
-      const message =
-        error.status === 409
-          ? t('AppAccounts.creation.limit_error')
-          : t('AppAccounts.creation.error')
-      showAlert({ message, severity: 'error' })
+      showAlert({ message: t('AppAccounts.creation.error'), severity: 'error' })
       setIsCreating(false)
     }
   }
