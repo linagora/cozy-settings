@@ -26,6 +26,7 @@ export const App = () => {
   const isSmallView = isMobile || isTablet
   const isBigView = !isSmallView
   const isMigrationEnabled = flag('settings.migration.enabled')
+  const isStackSearchEnabled = flag('cozy.search.stack.enabled')
 
   return (
     <Layout
@@ -33,10 +34,7 @@ export const App = () => {
     >
       <BarComponent
         appNamePrefix={null}
-        searchOptions={{
-          enabled: true,
-          stackSearch: flag('cozy.search.stack.enabled')
-        }}
+        searchOptions={{ enabled: true, stackSearch: isStackSearchEnabled }}
       />
       {App.renderExtra()}
       <Alerter />
