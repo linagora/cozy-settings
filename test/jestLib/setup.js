@@ -21,7 +21,7 @@ jest.mock('cozy-dataproxy-lib', () => ({
 }))
 
 jest.mock('cozy-search', () => ({
-  AssistantDialog: ({ children }) => children
+  SearchDialog: () => null
 }))
 
 // polyfill for requestAnimationFrame
