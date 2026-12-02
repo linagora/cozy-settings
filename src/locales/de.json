@@ -134,7 +134,8 @@
     "contact_support": "Kontakt",
     "terms_of_service": "Nutzungsbedingungen",
     "legal_notice": "Impressum",
-    "migration": "Migration"
+    "migration": "Migration",
+    "app_accounts": "App-Konten"
   },
   "loading": {
     "loading": "Wird geladen"
@@ -730,6 +731,75 @@
     "done": {
       "title": "Migration abgeschlossen!",
       "body": "%{count} Dateien erfolgreich aus Nextcloud importiert"
+    }
+  },
+  "AppAccounts": {
+    "title": "App-Konten",
+    "create": "Erstellen",
+    "cancel": "Abbrechen",
+    "back": "Zurück",
+    "setup_guides": "Einrichtungsanleitungen",
+    "retry": "Erneut versuchen",
+    "list_error": "Ihre App-Konten konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "tabs": {
+      "accounts": "Konten",
+      "servers": "Verbindungseinstellungen"
+    },
+    "accounts": {
+      "title": "Mit anderen Apps synchronisieren",
+      "description": "Verbinden Sie Outlook, Thunderbird, Apple Mail oder Ihr Telefon mit Ihren Twake-E-Mails, -Kalendern und -Kontakten. Jede App erhält ein eigenes Passwort, das jederzeit widerrufen werden kann."
+    },
+    "empty": {
+      "title": "Kein App-Konto",
+      "text": "Erstellen Sie eines für jede App oder jedes Gerät, das Sie verbinden möchten."
+    },
+    "item": {
+      "created_at": "erstellt am %{date}",
+      "last_used_at": "vor %{distance} verwendet"
+    },
+    "revoke": {
+      "cta": "Widerrufen",
+      "title": "„%{name}“ widerrufen?",
+      "description": "Die App wird sofort getrennt und kann Ihre E-Mails, Kalender und Kontakte nicht mehr synchronisieren.",
+      "success": "Zugriff von %{name} widerrufen",
+      "error": "Das App-Konto konnte nicht widerrufen werden. Bitte versuchen Sie es erneut."
+    },
+    "creation": {
+      "title": "App-Konto erstellen",
+      "description": "Ein eigenes Passwort für Ihre E-Mails, Kalender und Kontakte, ohne Ihr Twake-Passwort preiszugeben.",
+      "name_label": "Namen wählen",
+      "name_helper": "Nur für Sie: So finden und widerrufen Sie es später leichter.",
+      "submit": "Konto erstellen",
+      "error": "Das App-Konto konnte nicht erstellt werden. Bitte versuchen Sie es erneut.",
+      "limit_error": "Sie haben die maximale Anzahl an App-Konten erreicht. Widerrufen Sie eines, bevor Sie ein neues erstellen."
+    },
+    "credentials": {
+      "description": "Kopieren Sie diese Angaben in Ihre App. Das Passwort wird nur einmal angezeigt.",
+      "warning_title": "Dieses Passwort wird nicht mehr angezeigt",
+      "warning_text": "Stellen Sie sicher, dass Ihre App verbunden ist und funktioniert, bevor Sie fortfahren. Bei Verlust widerrufen Sie es und erstellen ein neues.",
+      "title": "Ihre Zugangsdaten",
+      "login": "E-Mail (Benutzername)",
+      "password": "Passwort",
+      "finish": "Verbunden, fertig"
+    },
+    "servers": {
+      "title": "Verbindungseinstellungen",
+      "description": "In Ihrer App eingeben, falls sie sie nicht automatisch erkennt.",
+      "empty": "Für diese Bereitstellung sind keine Verbindungseinstellungen verfügbar.",
+      "error": "Die Verbindungseinstellungen konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+      "protocol": {
+        "imap": "IMAP",
+        "smtp": "SMTP",
+        "caldav": "CalDAV",
+        "carddav": "CardDAV"
+      },
+      "host": {
+        "imap": "Posteingangsserver",
+        "smtp": "Postausgangsserver"
+      },
+      "port": "Port",
+      "security": "Sicherheit",
+      "url": "Server-URL"
     }
   }
 }

@@ -134,7 +134,8 @@
     "contact_support": "Liên hệ chúng tôi",
     "terms_of_service": "Điều khoản dịch vụ",
     "legal_notice": "Thông báo pháp lý",
-    "migration": "Di chuyển dữ liệu"
+    "migration": "Di chuyển dữ liệu",
+    "app_accounts": "Tài khoản ứng dụng"
   },
   "loading": {
     "loading": "Đang tải"
@@ -730,6 +731,75 @@
     "done": {
       "title": "Di chuyển hoàn tất!",
       "body": "Đã nhập thành công %{count} tệp từ Nextcloud"
+    }
+  },
+  "AppAccounts": {
+    "title": "Tài khoản ứng dụng",
+    "create": "Tạo",
+    "cancel": "Hủy",
+    "back": "Quay lại",
+    "setup_guides": "Hướng dẫn cài đặt",
+    "retry": "Thử lại",
+    "list_error": "Không thể tải tài khoản ứng dụng của bạn. Vui lòng thử lại sau.",
+    "tabs": {
+      "accounts": "Tài khoản",
+      "servers": "Thông số kết nối"
+    },
+    "accounts": {
+      "title": "Đồng bộ với các ứng dụng khác",
+      "description": "Kết nối Outlook, Thunderbird, Apple Mail hoặc điện thoại của bạn với thư, lịch và danh bạ Twake. Mỗi ứng dụng có mật khẩu riêng, có thể thu hồi bất cứ lúc nào."
+    },
+    "empty": {
+      "title": "Chưa có tài khoản ứng dụng",
+      "text": "Tạo một tài khoản cho mỗi ứng dụng hoặc thiết bị cần kết nối."
+    },
+    "item": {
+      "created_at": "tạo ngày %{date}",
+      "last_used_at": "đã dùng %{distance} trước"
+    },
+    "revoke": {
+      "cta": "Thu hồi",
+      "title": "Thu hồi \"%{name}\"?",
+      "description": "Ứng dụng sẽ bị ngắt kết nối ngay lập tức và không thể đồng bộ thư, lịch và danh bạ của bạn nữa.",
+      "success": "Đã thu hồi quyền truy cập của %{name}",
+      "error": "Không thể thu hồi tài khoản ứng dụng. Vui lòng thử lại."
+    },
+    "creation": {
+      "title": "Tạo tài khoản ứng dụng",
+      "description": "Mật khẩu riêng cho thư, lịch và danh bạ của bạn, không làm lộ mật khẩu Twake.",
+      "name_label": "Chọn tên",
+      "name_helper": "Chỉ dành cho bạn: giúp bạn tìm và thu hồi tài khoản sau này.",
+      "submit": "Tạo tài khoản",
+      "error": "Không thể tạo tài khoản ứng dụng. Vui lòng thử lại.",
+      "limit_error": "Bạn đã đạt số lượng tài khoản ứng dụng tối đa. Hãy thu hồi một tài khoản trước khi tạo tài khoản mới."
+    },
+    "credentials": {
+      "description": "Sao chép các thông tin này vào ứng dụng của bạn. Mật khẩu chỉ hiển thị một lần.",
+      "warning_title": "Mật khẩu này sẽ không được hiển thị lại",
+      "warning_text": "Hãy đảm bảo ứng dụng của bạn đã kết nối và hoạt động trước khi hoàn tất. Nếu bị mất, hãy thu hồi và tạo tài khoản mới.",
+      "title": "Thông tin đăng nhập của bạn",
+      "login": "Email (tên người dùng)",
+      "password": "Mật khẩu",
+      "finish": "Đã kết nối, hoàn tất"
+    },
+    "servers": {
+      "title": "Thông số kết nối",
+      "description": "Nhập vào ứng dụng của bạn nếu ứng dụng không tự phát hiện.",
+      "empty": "Không có thông số kết nối nào cho bản triển khai này.",
+      "error": "Không thể tải thông số kết nối. Vui lòng thử lại sau.",
+      "protocol": {
+        "imap": "IMAP",
+        "smtp": "SMTP",
+        "caldav": "CalDAV",
+        "carddav": "CardDAV"
+      },
+      "host": {
+        "imap": "Máy chủ thư đến",
+        "smtp": "Máy chủ thư đi"
+      },
+      "port": "Cổng",
+      "security": "Bảo mật",
+      "url": "URL máy chủ"
     }
   }
 }
