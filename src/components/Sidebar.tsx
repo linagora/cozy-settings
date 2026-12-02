@@ -10,6 +10,7 @@ import {
   Justice,
   LockScreen,
   Logout,
+  ManageAccounts,
   Palette,
   People
 } from '@linagora/twake-icons'
@@ -112,6 +113,14 @@ export const Sidebar = (): JSX.Element => {
           primary={t('Nav.sessions')}
           icon={Globe}
         />
+
+        {flag('settings.applicative-accounts.enabled') && (
+          <MenuItemNavLink
+            to={routes.appAccounts}
+            primary={t('Nav.app_accounts')}
+            icon={ManageAccounts}
+          />
+        )}
       </MenuList>
 
       <MenuList title={t('Nav.header_other')}>

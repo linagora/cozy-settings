@@ -12,6 +12,7 @@ import {
   Justice,
   LockScreen,
   Logout,
+  ManageAccounts,
   Openwith,
   Palette,
   People
@@ -149,6 +150,14 @@ export const SidebarDesktop = () => {
               <NavText>{t('Nav.sessions')}</NavText>
             </NavLink>
           </NavItem>
+          {flag('settings.applicative-accounts.enabled') && (
+            <NavItem>
+              <NavLink to={routes.appAccounts}>
+                <NavIcon icon={ManageAccounts} />
+                <NavText>{t('Nav.app_accounts')}</NavText>
+              </NavLink>
+            </NavItem>
+          )}
         </NavDesktopDropdown>
 
         <NavDesktopDropdown label={t('Nav.header_other')}>
