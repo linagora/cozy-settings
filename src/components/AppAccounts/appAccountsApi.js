@@ -8,7 +8,7 @@ export const fetchAppAccounts = async client => {
   return appAccounts.map(appAccount => ({
     id: appAccount.uid,
     name: appAccount.name ?? appAccount.uid,
-    createdAt: appAccount.created_at ?? null
+    createdAt: appAccount.createdAt ?? null
   }))
 }
 
