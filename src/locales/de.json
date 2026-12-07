@@ -276,6 +276,7 @@
     "subtitle": "Anzeigemodus (hell/dunkel)",
     "light": "Heller Modus",
     "dark": "Dunkler Modus",
+    "contrast": "Modus mit hohem Kontrast",
     "auto": "Dynamisch (Geräteeinstellungen)"
   },
   "DevicesView": {

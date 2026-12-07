@@ -34,6 +34,10 @@ const AppearanceView = ({ instance }) => {
       label: t('AppearanceView.dark')
     },
     {
+      value: 'contrast',
+      label: t('AppearanceView.contrast')
+    },
+    {
       value: 'auto',
       label: t('AppearanceView.auto')
     }
