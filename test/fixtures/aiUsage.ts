@@ -35,6 +35,11 @@ export function makeUsage(answer: unknown): AiUsage {
   return usage
 }
 
+/** The flags of a deployment that shows the AI usage */
+export const AI_USAGE_FLAGS: Record<string, unknown> = {
+  'settings.ai-usage.enabled': true
+}
+
 /** A user outside any organization, with an open session */
 export const OPEN_SESSION: WireAnswer = {
   user: {
