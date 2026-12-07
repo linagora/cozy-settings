@@ -276,6 +276,7 @@
     "subtitle": "Mode d'affichage (clair/sombre)",
     "light": "Mode Clair",
     "dark": "Mode Sombre",
+    "contrast": "Mode Contraste élevé",
     "auto": "Dynamique (réglage du terminal)"
   },
   "DevicesView": {

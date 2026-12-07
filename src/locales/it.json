@@ -276,6 +276,7 @@
     "subtitle": "Modalità di visualizzazione (chiara/scura)",
     "light": "Modalità chiara",
     "dark": "Modalità scura",
+    "contrast": "Modalità ad alto contrasto",
     "auto": "Dinamica (impostazioni del dispositivo)"
   },
   "DevicesView": {

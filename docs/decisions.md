@@ -78,3 +78,10 @@ Append only: add new entries at the end, never edit past ones.
 - Decided by: Quentin Valmori (CTO), 2026-12-11.
 - Why: jsdom 31 is faster and more faithful than jsdom 26.
 - Scope: tests.
+
+## 2026-12-07, [UX] The contrast theme is labelled "High contrast mode"
+
+- Decision: Appearance lists the `contrast` theme as "High contrast mode", between "Dark mode" and "Dynamic", in all seven languages (French: "Mode Contraste élevé").
+- Decided by: the agent in a session with Camille Moussu, to be confirmed by design; the wording follows the "High contrast" label of twake-contacts-frontend.
+- Why: the same theme gets the same name across the Twake apps, in the form of the other options of the list.
+- Scope: desktop and mobile, Appearance page.
