@@ -276,6 +276,7 @@
     "subtitle": "Chế độ hiển thị (sáng/tối)",
     "light": "Chế độ sáng",
     "dark": "Chế độ tối",
+    "contrast": "Chế độ tương phản cao",
     "auto": "Tự động (cài đặt thiết bị)"
   },
   "DevicesView": {

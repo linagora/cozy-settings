@@ -276,6 +276,7 @@
     "subtitle": "Display mode (light/dark)",
     "light": "Light mode",
     "dark": "Dark mode",
+    "contrast": "High contrast mode",
     "auto": "Dynamic (device settings)"
   },
   "DevicesView": {

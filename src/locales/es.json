@@ -276,6 +276,7 @@
     "subtitle": "Modo de visualización (claro/oscuro)",
     "light": "Modo claro",
     "dark": "Modo oscuro",
+    "contrast": "Modo de alto contraste",
     "auto": "Dinámico (ajustes del dispositivo)"
   },
   "DevicesView": {
