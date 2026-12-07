@@ -40,12 +40,14 @@ import Typography from 'cozy-ui/transpiled/react/Typography'
 import { isAppAccountsPageEnabled } from '@/components/AppAccounts/helpers'
 import { usePremium } from '@/components/Premium/PremiumProvider'
 import { routes } from '@/constants/routes'
+import { useHelpLink } from '@/hooks/useHelpLink'
 import { useLogout } from '@/hooks/useLogout'
 
 export const SidebarDesktop = () => {
   const { t } = useI18n()
   const logout = useLogout()
-  const { isLoaded, instance, context, diskUsage } = useInstanceInfo()
+  const { isLoaded, instance, diskUsage } = useInstanceInfo()
+  const helpLink = useHelpLink()
   const { canOpenPremiumLink, premiumLink } = usePremium()
 
   const NavLink = genNavLinkForV6(RouterLink)
@@ -162,9 +164,9 @@ export const SidebarDesktop = () => {
         </NavDesktopDropdown>
 
         <NavDesktopDropdown label={t('Nav.header_other')}>
-          {context?.data?.help_link && (
+          {helpLink && (
             <NavItem>
-              <NavLink to={context.data.help_link} target="_blank">
+              <NavLink to={helpLink} target="_blank">
                 <NavIcon icon={HelpOutlined} />
                 <NavText className="u-flex-grow-1">
                   {t('Nav.primary_faq')}
