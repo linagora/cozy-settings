@@ -2,7 +2,7 @@ import { Icon, CheckCircle, Trash } from '@linagora/twake-icons'
 import React, { useState, useCallback } from 'react'
 import { useI18n } from 'twake-i18n'
 
-import { useInstanceInfo, useQuery, isQueryLoading } from 'cozy-client'
+import { useQuery, isQueryLoading } from 'cozy-client'
 import Button from 'cozy-ui/transpiled/react/Buttons'
 import Chip from 'cozy-ui/transpiled/react/Chips'
 import List from 'cozy-ui/transpiled/react/List'
@@ -22,6 +22,7 @@ import NextcloudTransferDialog from '@/components/Migration/NextcloudTransferDia
 import useMigration from '@/components/Migration/useMigration'
 import Page from '@/components/Page'
 import PageTitle from '@/components/PageTitle'
+import { useHelpLink } from '@/hooks/useHelpLink'
 import { buildCompletedNextcloudMigrationsQuery } from '@/lib/queries'
 
 const SNACKBAR_AUTO_HIDE_MS = 6000
@@ -237,8 +238,7 @@ const DumbMigration = ({
 const Migration = () => {
   const { t } = useI18n()
   const { showAlert } = useAlert()
-  const { context } = useInstanceInfo()
-  const helpLink = context?.data?.help_link || 'https://twake.app/en/support/'
+  const helpLink = useHelpLink() || 'https://twake.app/en/support/'
 
   const completedMigrationsQuery = buildCompletedNextcloudMigrationsQuery()
   const { data: completedMigrations, ...completedMigrationsQueryState } =

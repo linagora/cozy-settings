@@ -32,6 +32,7 @@ import { MenuItemButton } from '@/components/menu/MenuItemButton'
 import { MenuItemNavLink } from '@/components/menu/MenuItemNavLink'
 import { MenuList } from '@/components/menu/MenuList'
 import { routes } from '@/constants/routes'
+import { useHelpLink } from '@/hooks/useHelpLink'
 import { useLogout } from '@/hooks/useLogout'
 
 export const Sidebar = (): JSX.Element => {
@@ -39,7 +40,8 @@ export const Sidebar = (): JSX.Element => {
 
   const { t } = useI18n()
 
-  const { isLoaded, instance, context, diskUsage } = useInstanceInfo()
+  const { isLoaded, instance, diskUsage } = useInstanceInfo()
+  const helpLink = useHelpLink()
 
   const percent = isLoaded
     ? makeDiskInfos(diskUsage.data.used, diskUsage.data.quota).percentUsage
@@ -125,10 +127,10 @@ export const Sidebar = (): JSX.Element => {
       </MenuList>
 
       <MenuList title={t('Nav.header_other')}>
-        {context?.data?.help_link && (
+        {helpLink && (
           <MenuItemAnchor
             primary={t('Nav.primary_faq')}
-            href={context.data.help_link}
+            href={helpLink}
             target="_blank"
             icon={HelpOutlined}
           />
