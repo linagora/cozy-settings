@@ -334,6 +334,41 @@
     "storage_warning": "Storage is almost full. You can free up space by deleting unnecessary files or subscribing for more space.",
     "see_offer": "Upgrade storage"
   },
+  "AiUsage": {
+    "title": "AI usage",
+    "load_error": "An error occurred while loading your AI usage, please try again later.",
+    "retry": "Try again",
+    "not_counted": "Your AI usage is not counted on this service.",
+    "windows": {
+      "session": "5-hour session",
+      "week": "This week",
+      "month": "This month",
+      "year": "This year"
+    },
+    "session_idle": "Not started. Your session starts with your next AI request.",
+    "resets_session": "Resets %{date} at %{time}",
+    "resets_week": "Resets %{date} at %{time}",
+    "resets_month": "Resets %{date} at %{time}",
+    "resets_year": "Renews %{date} at %{time}",
+    "breakdown_title": "This month by service",
+    "breakdown_hint": "Share of your monthly limit used by each service.",
+    "breakdown_envelope": "The shares include what your organization paid for.",
+    "groups": {
+      "mail": "Mail",
+      "assistant": "Assistant",
+      "scribe": "Scribe",
+      "drive_indexing": "Drive indexing",
+      "chat_assistant": "The assistant in Chat",
+      "background": "Background work"
+    },
+    "alert_year_100": "You have reached your AI usage limit for this year. AI features are available again on %{date} at %{time}.",
+    "alert_month_100": "You have reached your AI usage limit for this month. AI features are available again on %{date} at %{time}.",
+    "alert_week_100": "You have reached your AI usage limit for this week. AI features are available again on %{date} at %{time}.",
+    "alert_background_stopped": "AI work in the background, such as indexing your files, is paused until %{date} at %{time} because it has used its share of this month.",
+    "alert_year_75": "You have used more than 75% of your AI usage for this year. It renews on %{date} at %{time}.",
+    "alert_month_75": "You have used more than 75% of your AI usage for this month. It resets on %{date} at %{time}.",
+    "alert_week_75": "You have used more than 75% of your AI usage for this week. It resets on %{date} at %{time}."
+  },
   "SessionsView": {
     "title": "Web connection history",
     "sync_date_format": "LLL d, yyyy",
