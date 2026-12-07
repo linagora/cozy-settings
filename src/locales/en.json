@@ -131,6 +131,7 @@
     "secondary_used": "%{percent}% used",
     "sessions": "Web connections",
     "storage": "Storage",
+    "ai_usage": "AI usage",
     "contact_support": "Contact us",
     "terms_of_service": "Terms of Service",
     "legal_notice": "Legal notice",

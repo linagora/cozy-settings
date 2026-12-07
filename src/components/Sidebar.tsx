@@ -1,4 +1,5 @@
 import {
+  Ai,
   CloudSync,
   ContractPermissions,
   Devices,
@@ -25,6 +26,9 @@ import Typography from 'cozy-ui/transpiled/react/Typography'
 
 import styles from '@/components/Sidebar.styl'
 
+import { useAiUsage } from '@/components/AiUsage/AiUsageProvider'
+import { isAiUsageEnabled } from '@/components/AiUsage/config'
+import { getMonthPercent } from '@/components/AiUsage/percent'
 import { isAppAccountsPageEnabled } from '@/components/AppAccounts/helpers'
 import { SubscriptionMenuItem } from '@/components/Subscription/SubscriptionMenuItem'
 import { MenuItemAnchor } from '@/components/menu/MenuItemAnchor'
@@ -44,6 +48,9 @@ export const Sidebar = (): JSX.Element => {
   const percent = isLoaded
     ? makeDiskInfos(diskUsage.data.used, diskUsage.data.quota).percentUsage
     : ''
+
+  const { state: aiUsage } = useAiUsage()
+  const aiUsagePercent = getMonthPercent(aiUsage)
 
   return (
     <nav role="navigation" className={styles.Sidebar}>
@@ -85,6 +92,24 @@ export const Sidebar = (): JSX.Element => {
           }
           icon={GraphCircle}
         />
+        {isAiUsageEnabled() && (
+          <MenuItemNavLink
+            to={routes.aiUsage}
+            primary={t('Nav.ai_usage')}
+            beforeEnd={
+              aiUsagePercent !== null ? (
+                <Typography
+                  variant="body2"
+                  className="u-mr-half"
+                  color="textSecondary"
+                >
+                  {t('Nav.secondary_used', { percent: aiUsagePercent })}
+                </Typography>
+              ) : null
+            }
+            icon={Ai}
+          />
+        )}
         {flag('settings.migration.enabled') && (
           <MenuItemNavLink
             to={routes.migration}
