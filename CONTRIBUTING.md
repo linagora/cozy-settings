@@ -63,7 +63,7 @@ $ git checkout -b my-branch origin/master
 
 #### Step 3: Code
 
-Well, we think you know how to do that. Just be sure to follow the coding guidelines from the community ([standard JS][stdjs], comment the code, etc).
+Well, we think you know how to do that. Just be sure to follow the coding guidelines from the community ([standard JS][stdjs]).
 
 #### Step 4: Test
 
