@@ -32,7 +32,7 @@ Pull Requests
 Please keep in mind that:
 
 - Pull-Requests point to the `master` branch
-- You need to cover your code and feature by tests
+- Cover the non-trivial business logic of your feature by tests
 - You may add documentation in the `/docs` directory to explain your choices if needed
 - We recommend to use [task lists][checkbox] to explain steps / features in your Pull-Request description
 - you do _not_ need to build app to submit a PR
