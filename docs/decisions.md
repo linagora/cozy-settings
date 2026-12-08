@@ -50,3 +50,17 @@ Append only: add new entries at the end, never edit past ones.
 - Decided by: Julien Ficheux, [#939](https://github.com/linagora/cozy-settings/pull/939), departing from decision 4 of [#935](https://github.com/linagora/cozy-settings/issues/935), which named an `intent://` link.
 - Why: the mobile app hands every link that is not http(s) to Android, where nothing handles `intent://`, and opens https links in an in-app browser rather than in the Play Store.
 - Scope: Android phones, application account creation.
+
+## 2026-12-08, [UX] Set up a phone from the credentials page
+
+- Decision: under the server settings of the credentials page, a block sets up a phone in two tabs, iPhone / iPad (with IMAP and SMTP, or CalDAV or CardDAV) and Android (with CalDAV or CardDAV); with one tab left, it shows without tabs. iPhone / iPad: a QR code of the profile link, with "Copy link", renewed before it expires while the page is open. Android: a QR code of the Twake Sync Google Play page, then a QR code of the `davx5://` link, without "Copy link" since it holds the password. On a phone, buttons for its own platform replace the QR codes; an iPad, seen as a Mac, gets the QR codes.
+- Decided by: Julien Ficheux, decisions 3 and 4 of [#935](https://github.com/linagora/cozy-settings/issues/935).
+- Why: the password exists only on this page, and typing it with the server settings on a phone is error-prone.
+- Scope: desktop and mobile, application account creation.
+
+## 2026-12-08, [Architecture] Settings builds the Twake Sync link itself
+
+- Decision: Settings builds the `davx5://` link from the account credentials and the CalDAV server of the `settings.applicative-accounts.servers` flag, or the CardDAV one without CalDAV. The iOS profile link comes from `POST /settings/app-accounts/mobileconfig`, and the password stays in the page state only.
+- Decided by: Julien Ficheux, decision 5 of [#935](https://github.com/linagora/cozy-settings/issues/935).
+- Why: Twake Sync opens `davx5://` login links as they are, so the stack only needs to serve the iOS profile.
+- Scope: desktop and mobile, application account creation.
