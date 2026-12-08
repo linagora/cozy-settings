@@ -797,6 +797,36 @@
       "port": "Puerto",
       "security": "Seguridad",
       "url": "URL del servidor"
+    },
+    "phone_setup": {
+      "tabs": {
+        "ios": "iPhone / iPad",
+        "android": "Android"
+      },
+      "ios": {
+        "title": "Escanee con su iPhone o iPad",
+        "description": "Abra la cámara y escanee este código. Safari descarga un perfil que configura Mail, Calendario y Contactos: instálelo desde Ajustes › Perfil descargado.",
+        "qr_code_label": "Código QR para configurar su iPhone o iPad",
+        "button_title": "Configurar este iPhone o iPad",
+        "button_description": "Descargue un perfil que configura Mail, Calendario y Contactos y, a continuación, instálelo desde Ajustes › Perfil descargado.",
+        "button_label": "Descargar el perfil"
+      },
+      "android": {
+        "install_title": "1. Instale Twake Sync",
+        "install_description": "Escanee este código para abrir Twake Sync en Google Play y, a continuación, toque Instalar. ¿Ya está instalada? Vaya al paso 2.",
+        "install_qr_code_label": "Código QR para instalar Twake Sync desde Google Play",
+        "copy_google_play_link": "Copiar el enlace de Google Play",
+        "scan_title": "2. Escanee este código con la cámara",
+        "scan_description": "Abra la cámara del teléfono y apúntela a este código. Toque el enlace: Twake Sync se abre con su cuenta ya rellenada; a continuación, toque Login.",
+        "scan_qr_code_label": "Código QR para configurar su teléfono Android",
+        "install_button_description": "Abra Twake Sync en Google Play y, a continuación, toque Instalar. ¿Ya está instalada? Vaya al paso 2.",
+        "install_button_label": "Instalar Twake Sync",
+        "open_title": "2. Abra Twake Sync",
+        "open_button_description": "Twake Sync se abre con su cuenta ya rellenada; a continuación, toque Login.",
+        "open_button_label": "Abrir Twake Sync"
+      },
+      "copy_link": "Copiar el enlace",
+      "error": "No se ha podido crear el enlace de configuración."
     }
   }
 }

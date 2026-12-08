@@ -797,6 +797,36 @@
       "port": "Porta",
       "security": "Sicurezza",
       "url": "URL del server"
+    },
+    "phone_setup": {
+      "tabs": {
+        "ios": "iPhone / iPad",
+        "android": "Android"
+      },
+      "ios": {
+        "title": "Scansiona con il tuo iPhone o iPad",
+        "description": "Apri la fotocamera e scansiona questo codice. Safari scarica un profilo che configura Mail, Calendario e Contatti: installalo da Impostazioni › Profilo scaricato.",
+        "qr_code_label": "Codice QR per configurare il tuo iPhone o iPad",
+        "button_title": "Configura questo iPhone o iPad",
+        "button_description": "Scarica un profilo che configura Mail, Calendario e Contatti, poi installalo da Impostazioni › Profilo scaricato.",
+        "button_label": "Scarica il profilo"
+      },
+      "android": {
+        "install_title": "1. Installa Twake Sync",
+        "install_description": "Scansiona questo codice per aprire Twake Sync su Google Play, poi tocca Installa. Già installata? Vai al passaggio 2.",
+        "install_qr_code_label": "Codice QR per installare Twake Sync da Google Play",
+        "copy_google_play_link": "Copia il link di Google Play",
+        "scan_title": "2. Scansiona questo codice con la fotocamera",
+        "scan_description": "Apri la fotocamera del telefono e inquadra questo codice. Tocca il link: Twake Sync si apre con il tuo account già compilato, poi tocca Login.",
+        "scan_qr_code_label": "Codice QR per configurare il tuo telefono Android",
+        "install_button_description": "Apri Twake Sync su Google Play, poi tocca Installa. Già installata? Vai al passaggio 2.",
+        "install_button_label": "Installa Twake Sync",
+        "open_title": "2. Apri Twake Sync",
+        "open_button_description": "Twake Sync si apre con il tuo account già compilato, poi tocca Login.",
+        "open_button_label": "Apri Twake Sync"
+      },
+      "copy_link": "Copia il link",
+      "error": "Impossibile creare il link di configurazione."
     }
   }
 }

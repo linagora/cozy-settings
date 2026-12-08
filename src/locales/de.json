@@ -797,6 +797,36 @@
       "port": "Port",
       "security": "Sicherheit",
       "url": "Server-URL"
+    },
+    "phone_setup": {
+      "tabs": {
+        "ios": "iPhone / iPad",
+        "android": "Android"
+      },
+      "ios": {
+        "title": "Mit Ihrem iPhone oder iPad scannen",
+        "description": "Öffnen Sie die Kamera und scannen Sie diesen Code. Safari lädt ein Profil herunter, das Mail, Kalender und Kontakte einrichtet: Installieren Sie es unter Einstellungen › Profil geladen.",
+        "qr_code_label": "QR-Code zum Einrichten Ihres iPhone oder iPad",
+        "button_title": "Dieses iPhone oder iPad einrichten",
+        "button_description": "Laden Sie ein Profil herunter, das Mail, Kalender und Kontakte einrichtet, und installieren Sie es dann unter Einstellungen › Profil geladen.",
+        "button_label": "Profil herunterladen"
+      },
+      "android": {
+        "install_title": "1. Twake Sync installieren",
+        "install_description": "Scannen Sie diesen Code, um Twake Sync bei Google Play zu öffnen, und tippen Sie dann auf Installieren. Bereits installiert? Weiter mit Schritt 2.",
+        "install_qr_code_label": "QR-Code zum Installieren von Twake Sync über Google Play",
+        "copy_google_play_link": "Google-Play-Link kopieren",
+        "scan_title": "2. Diesen Code mit der Kamera scannen",
+        "scan_description": "Öffnen Sie die Kamera Ihres Telefons und richten Sie sie auf diesen Code. Tippen Sie auf den Link: Twake Sync öffnet sich mit Ihrem bereits ausgefüllten Konto, tippen Sie dann auf Login.",
+        "scan_qr_code_label": "QR-Code zum Einrichten Ihres Android-Telefons",
+        "install_button_description": "Öffnen Sie Twake Sync bei Google Play und tippen Sie dann auf Installieren. Bereits installiert? Weiter mit Schritt 2.",
+        "install_button_label": "Twake Sync installieren",
+        "open_title": "2. Twake Sync öffnen",
+        "open_button_description": "Twake Sync öffnet sich mit Ihrem bereits ausgefüllten Konto, tippen Sie dann auf Login.",
+        "open_button_label": "Twake Sync öffnen"
+      },
+      "copy_link": "Link kopieren",
+      "error": "Der Einrichtungslink konnte nicht erstellt werden."
     }
   }
 }
