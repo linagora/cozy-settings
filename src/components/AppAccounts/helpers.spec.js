@@ -1,9 +1,12 @@
 import flag from 'cozy-flags'
 
 import {
+  computeProfileLinkRenewalDelay,
   getAppAccountInitials,
+  getAppAccountsPhoneTargets,
   getAppAccountsProtocols,
-  isAppAccountsPageEnabled
+  isAppAccountsPageEnabled,
+  makeTwakeSyncUrl
 } from '@/components/AppAccounts/helpers'
 
 jest.mock('cozy-flags')
@@ -36,6 +39,100 @@ describe('getAppAccountsProtocols', () => {
     }
 
     expect(getAppAccountsProtocols(servers)).toEqual(['imap', 'caldav'])
+  })
+})
+
+describe('getAppAccountsPhoneTargets', () => {
+  const mail = {
+    imap: { host: 'imap.example.com', port: 993, security: 'SSL/TLS' },
+    smtp: { host: 'smtp.example.com', port: 465, security: 'SSL/TLS' }
+  }
+
+  it('offers both phones when calendars or contacts are served', () => {
+    const servers = { carddav: { url: 'https://dav.example.com/' } }
+
+    expect(getAppAccountsPhoneTargets(servers)).toEqual(['ios', 'android'])
+  })
+
+  it('offers only the iPhone for the mail alone', () => {
+    expect(getAppAccountsPhoneTargets(mail)).toEqual(['ios'])
+  })
+
+  it('offers no phone for half of the mail settings', () => {
+    expect(getAppAccountsPhoneTargets({ imap: mail.imap })).toEqual([])
+  })
+
+  it('offers no phone for a DAV url without a scheme', () => {
+    const servers = { caldav: { url: 'dav.example.com/calendars/' } }
+
+    expect(getAppAccountsPhoneTargets(servers)).toEqual([])
+  })
+
+  it('offers no phone for a DAV url with a port and no scheme', () => {
+    const servers = { caldav: { url: 'dav.example.com:8443/calendars/' } }
+
+    expect(getAppAccountsPhoneTargets(servers)).toEqual([])
+  })
+})
+
+describe('Twake Sync links', () => {
+  const credentials = {
+    login: 'alice@example.com',
+    password: 'AbC3@-2xYz!-9pQr#-pQ5$'
+  }
+  const servers = {
+    caldav: { url: 'https://dav.example.com:8443/calendars/' },
+    carddav: { url: 'https://contacts.example.com/' }
+  }
+
+  it('fills in the CalDAV server with encoded credentials', () => {
+    expect(makeTwakeSyncUrl({ ...credentials, servers })).toBe(
+      'davx5://alice%40example.com:AbC3%40-2xYz!-9pQr%23-pQ5%24@dav.example.com:8443/calendars/'
+    )
+  })
+
+  it('falls back to the CardDAV server without CalDAV', () => {
+    expect(
+      makeTwakeSyncUrl({
+        ...credentials,
+        servers: { carddav: servers.carddav }
+      })
+    ).toBe(
+      'davx5://alice%40example.com:AbC3%40-2xYz!-9pQr%23-pQ5%24@contacts.example.com/'
+    )
+  })
+
+  it('skips an empty CalDAV url for the CardDAV server', () => {
+    expect(
+      makeTwakeSyncUrl({
+        ...credentials,
+        servers: { caldav: { url: '' }, carddav: servers.carddav }
+      })
+    ).toBe(
+      'davx5://alice%40example.com:AbC3%40-2xYz!-9pQr%23-pQ5%24@contacts.example.com/'
+    )
+  })
+})
+
+describe('computeProfileLinkRenewalDelay', () => {
+  const now = new Date('2026-12-08T10:00:00Z').getTime()
+
+  it('renews the link one minute before it expires', () => {
+    expect(
+      computeProfileLinkRenewalDelay({
+        expiresAt: '2026-12-08T10:08:00Z',
+        now
+      })
+    ).toBe(7 * 60 * 1000)
+  })
+
+  it('waits a minute before renewing when the client clock runs ahead', () => {
+    expect(
+      computeProfileLinkRenewalDelay({
+        expiresAt: '2026-12-08T09:55:00Z',
+        now
+      })
+    ).toBe(60 * 1000)
   })
 })
 
