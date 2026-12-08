@@ -797,6 +797,36 @@
       "port": "Port",
       "security": "Sécurité",
       "url": "URL du serveur"
+    },
+    "phone_setup": {
+      "tabs": {
+        "ios": "iPhone / iPad",
+        "android": "Android"
+      },
+      "ios": {
+        "title": "Scannez avec votre iPhone ou iPad",
+        "description": "Ouvrez l'appareil photo et scannez ce code. Safari télécharge un profil qui configure Mail, Calendrier et Contacts\u00a0: installez-le depuis Réglages › Profil téléchargé.",
+        "qr_code_label": "QR code pour configurer votre iPhone ou iPad",
+        "button_title": "Configurer cet iPhone ou iPad",
+        "button_description": "Téléchargez un profil qui configure Mail, Calendrier et Contacts, puis installez-le depuis Réglages › Profil téléchargé.",
+        "button_label": "Télécharger le profil"
+      },
+      "android": {
+        "install_title": "1. Installez Twake Sync",
+        "install_description": "Scannez ce code pour ouvrir Twake Sync sur Google Play, puis touchez Installer. Déjà installée\u00a0? Passez à l'étape 2.",
+        "install_qr_code_label": "QR code pour installer Twake Sync depuis Google Play",
+        "copy_google_play_link": "Copier le lien Google Play",
+        "scan_title": "2. Scannez ce code avec votre appareil photo",
+        "scan_description": "Ouvrez l'appareil photo de votre téléphone et pointez-le vers ce code. Touchez le lien\u00a0: Twake Sync s'ouvre avec votre compte prérempli, puis touchez Login.",
+        "scan_qr_code_label": "QR code pour configurer votre téléphone Android",
+        "install_button_description": "Ouvrez Twake Sync sur Google Play, puis touchez Installer. Déjà installée\u00a0? Passez à l'étape 2.",
+        "install_button_label": "Installer Twake Sync",
+        "open_title": "2. Ouvrez Twake Sync",
+        "open_button_description": "Twake Sync s'ouvre avec votre compte prérempli, puis touchez Login.",
+        "open_button_label": "Ouvrir Twake Sync"
+      },
+      "copy_link": "Copier le lien",
+      "error": "Le lien de configuration n'a pas pu être créé."
     }
   }
 }

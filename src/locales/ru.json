@@ -797,6 +797,36 @@
       "port": "Порт",
       "security": "Безопасность",
       "url": "URL сервера"
+    },
+    "phone_setup": {
+      "tabs": {
+        "ios": "iPhone / iPad",
+        "android": "Android"
+      },
+      "ios": {
+        "title": "Отсканируйте на iPhone или iPad",
+        "description": "Откройте камеру и отсканируйте этот код. Safari загрузит профиль, который настроит Почту, Календарь и Контакты: установите его в разделе Настройки › Профиль загружен.",
+        "qr_code_label": "QR-код для настройки iPhone или iPad",
+        "button_title": "Настроить этот iPhone или iPad",
+        "button_description": "Загрузите профиль, который настроит Почту, Календарь и Контакты, затем установите его в разделе Настройки › Профиль загружен.",
+        "button_label": "Загрузить профиль"
+      },
+      "android": {
+        "install_title": "1. Установите Twake Sync",
+        "install_description": "Отсканируйте этот код, чтобы открыть Twake Sync в Google Play, затем нажмите «Установить». Уже установлено? Перейдите к шагу 2.",
+        "install_qr_code_label": "QR-код для установки Twake Sync из Google Play",
+        "copy_google_play_link": "Скопировать ссылку на Google Play",
+        "scan_title": "2. Отсканируйте этот код камерой",
+        "scan_description": "Откройте камеру телефона и наведите её на этот код. Нажмите на ссылку: Twake Sync откроется с уже заполненной учётной записью, затем нажмите Login.",
+        "scan_qr_code_label": "QR-код для настройки телефона Android",
+        "install_button_description": "Откройте Twake Sync в Google Play, затем нажмите «Установить». Уже установлено? Перейдите к шагу 2.",
+        "install_button_label": "Установить Twake Sync",
+        "open_title": "2. Откройте Twake Sync",
+        "open_button_description": "Twake Sync откроется с уже заполненной учётной записью, затем нажмите Login.",
+        "open_button_label": "Открыть Twake Sync"
+      },
+      "copy_link": "Скопировать ссылку",
+      "error": "Не удалось создать ссылку для настройки."
     }
   }
 }

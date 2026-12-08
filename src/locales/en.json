@@ -797,6 +797,36 @@
       "port": "Port",
       "security": "Security",
       "url": "Server URL"
+    },
+    "phone_setup": {
+      "tabs": {
+        "ios": "iPhone / iPad",
+        "android": "Android"
+      },
+      "ios": {
+        "title": "Scan with your iPhone or iPad",
+        "description": "Open the camera and scan this code. Safari downloads a profile that sets up Mail, Calendar and Contacts: install it from Settings › Profile Downloaded.",
+        "qr_code_label": "QR code to set up your iPhone or iPad",
+        "button_title": "Set up this iPhone or iPad",
+        "button_description": "Download a profile that sets up Mail, Calendar and Contacts, then install it from Settings › Profile Downloaded.",
+        "button_label": "Download the profile"
+      },
+      "android": {
+        "install_title": "1. Install Twake Sync",
+        "install_description": "Scan this code to open Twake Sync on Google Play, then tap Install. Already installed? Go to step 2.",
+        "install_qr_code_label": "QR code to install Twake Sync from Google Play",
+        "copy_google_play_link": "Copy Google Play link",
+        "scan_title": "2. Scan this code with your camera",
+        "scan_description": "Open your phone camera and point it at this code. Tap the link: Twake Sync opens with your account filled in, then tap Login.",
+        "scan_qr_code_label": "QR code to set up your Android phone",
+        "install_button_description": "Open Twake Sync on Google Play, then tap Install. Already installed? Go to step 2.",
+        "install_button_label": "Install Twake Sync",
+        "open_title": "2. Open Twake Sync",
+        "open_button_description": "Twake Sync opens with your account filled in, then tap Login.",
+        "open_button_label": "Open Twake Sync"
+      },
+      "copy_link": "Copy link",
+      "error": "The setup link could not be created."
     }
   }
 }

@@ -797,6 +797,36 @@
       "port": "Cổng",
       "security": "Bảo mật",
       "url": "URL máy chủ"
+    },
+    "phone_setup": {
+      "tabs": {
+        "ios": "iPhone / iPad",
+        "android": "Android"
+      },
+      "ios": {
+        "title": "Quét bằng iPhone hoặc iPad của bạn",
+        "description": "Mở camera và quét mã này. Safari sẽ tải về một hồ sơ để thiết lập Mail, Lịch và Danh bạ: hãy cài đặt hồ sơ trong Cài đặt › Đã tải về hồ sơ.",
+        "qr_code_label": "Mã QR để thiết lập iPhone hoặc iPad của bạn",
+        "button_title": "Thiết lập iPhone hoặc iPad này",
+        "button_description": "Tải về một hồ sơ để thiết lập Mail, Lịch và Danh bạ, sau đó cài đặt hồ sơ trong Cài đặt › Đã tải về hồ sơ.",
+        "button_label": "Tải về hồ sơ"
+      },
+      "android": {
+        "install_title": "1. Cài đặt Twake Sync",
+        "install_description": "Quét mã này để mở Twake Sync trên Google Play, sau đó chạm vào Cài đặt. Đã cài đặt? Chuyển sang bước 2.",
+        "install_qr_code_label": "Mã QR để cài đặt Twake Sync từ Google Play",
+        "copy_google_play_link": "Sao chép liên kết Google Play",
+        "scan_title": "2. Quét mã này bằng camera",
+        "scan_description": "Mở camera trên điện thoại và hướng vào mã này. Chạm vào liên kết: Twake Sync mở ra với tài khoản đã được điền sẵn, sau đó chạm vào Login.",
+        "scan_qr_code_label": "Mã QR để thiết lập điện thoại Android của bạn",
+        "install_button_description": "Mở Twake Sync trên Google Play, sau đó chạm vào Cài đặt. Đã cài đặt? Chuyển sang bước 2.",
+        "install_button_label": "Cài đặt Twake Sync",
+        "open_title": "2. Mở Twake Sync",
+        "open_button_description": "Twake Sync mở ra với tài khoản đã được điền sẵn, sau đó chạm vào Login.",
+        "open_button_label": "Mở Twake Sync"
+      },
+      "copy_link": "Sao chép liên kết",
+      "error": "Không thể tạo liên kết thiết lập."
     }
   }
 }
