@@ -43,3 +43,10 @@ Append only: add new entries at the end, never edit past ones.
 - Decided by: Julien Ficheux, in an agent session on 2026-12-02 ([#932](https://github.com/linagora/cozy-settings/pull/932)), after decision 1.b of [#925](https://github.com/linagora/cozy-settings/issues/925#issuecomment-7272665512) (no maximum number of accounts).
 - Why: LDAP-REST answers a reached limit with a `400` it shares with other errors, and the product wants no limit.
 - Scope: desktop and mobile, application account creation.
+
+## 2026-12-08, [UX] Two buttons set up an Android phone
+
+- Decision: on an Android phone, the two steps of the mockup become two buttons: "Install Twake Sync", which opens `market://details?id=com.twake.android.sync`, then "Open Twake Sync", which opens the `davx5://` link. The same in a browser and in the Twake Workplace mobile app, with no `intent://` link.
+- Decided by: Julien Ficheux, [#939](https://github.com/linagora/cozy-settings/pull/939), departing from decision 4 of [#935](https://github.com/linagora/cozy-settings/issues/935), which named an `intent://` link.
+- Why: the mobile app hands every link that is not http(s) to Android, where nothing handles `intent://`, and opens https links in an in-app browser rather than in the Play Store.
+- Scope: Android phones, application account creation.
