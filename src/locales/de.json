@@ -131,6 +131,7 @@
     "secondary_used": "%{percent}% belegt",
     "sessions": "Webverbindungen",
     "storage": "Speicherplatz",
+    "ai_usage": "KI-Nutzung",
     "contact_support": "Kontakt",
     "terms_of_service": "Nutzungsbedingungen",
     "legal_notice": "Impressum",
@@ -333,6 +334,41 @@
     "storage_available": "Verfügbar: %{spaceAvailable} GB",
     "storage_warning": "Der Speicherplatz ist fast voll. Sie können Platz schaffen, indem Sie nicht benötigte Dateien löschen oder mehr Speicherplatz abonnieren.",
     "see_offer": "Speicherplatz erweitern"
+  },
+  "AiUsage": {
+    "title": "KI-Nutzung",
+    "load_error": "Beim Laden Ihrer KI-Nutzung ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut.",
+    "retry": "Erneut versuchen",
+    "not_counted": "Ihre KI-Nutzung wird bei diesem Dienst nicht erfasst.",
+    "windows": {
+      "session": "5-Stunden-Sitzung",
+      "week": "Diese Woche",
+      "month": "Dieser Monat",
+      "year": "Dieses Jahr"
+    },
+    "session_idle": "Noch nicht gestartet. Ihre Sitzung beginnt mit Ihrer nächsten KI-Anfrage.",
+    "resets_session": "Wird am %{date} um %{time} Uhr zurückgesetzt",
+    "resets_week": "Wird am %{date} um %{time} Uhr zurückgesetzt",
+    "resets_month": "Wird am %{date} um %{time} Uhr zurückgesetzt",
+    "resets_year": "Wird am %{date} um %{time} Uhr erneuert",
+    "breakdown_title": "Dieser Monat nach Dienst",
+    "breakdown_hint": "Anteil Ihres Monatslimits, den jeder Dienst verbraucht hat.",
+    "breakdown_envelope": "Die Anteile enthalten, was Ihre Organisation bezahlt hat.",
+    "groups": {
+      "mail": "Mail",
+      "assistant": "Assistent",
+      "scribe": "Scribe",
+      "drive_indexing": "Drive-Indexierung",
+      "chat_assistant": "Der Assistent in Chat",
+      "background": "Hintergrundaufgaben"
+    },
+    "alert_year_100": "Sie haben Ihr KI-Nutzungslimit für dieses Jahr erreicht. KI-Funktionen sind ab dem %{date} um %{time} Uhr wieder verfügbar.",
+    "alert_month_100": "Sie haben Ihr KI-Nutzungslimit für diesen Monat erreicht. KI-Funktionen sind ab dem %{date} um %{time} Uhr wieder verfügbar.",
+    "alert_week_100": "Sie haben Ihr KI-Nutzungslimit für diese Woche erreicht. KI-Funktionen sind ab %{date} um %{time} Uhr wieder verfügbar.",
+    "alert_background_stopped": "KI-Aufgaben im Hintergrund, etwa die Indexierung Ihrer Dateien, sind bis zum %{date} um %{time} Uhr pausiert, weil sie ihren Anteil an diesem Monat verbraucht haben.",
+    "alert_year_75": "Sie haben mehr als 75 % Ihres KI-Nutzungslimits für dieses Jahr verbraucht. Es wird am %{date} um %{time} Uhr erneuert.",
+    "alert_month_75": "Sie haben mehr als 75 % Ihres KI-Nutzungslimits für diesen Monat verbraucht. Es wird am %{date} um %{time} Uhr zurückgesetzt.",
+    "alert_week_75": "Sie haben mehr als 75 % Ihres KI-Nutzungslimits für diese Woche verbraucht. Es wird am %{date} um %{time} Uhr zurückgesetzt."
   },
   "SessionsView": {
     "title": "Verlauf der Webverbindungen",

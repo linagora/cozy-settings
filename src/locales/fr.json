@@ -131,6 +131,7 @@
     "secondary_used": "%{percent}% utilisé",
     "sessions": "Connexions web",
     "storage": "Stockage",
+    "ai_usage": "Utilisation de l'IA",
     "contact_support": "Nous contacter",
     "terms_of_service": "Conditions générales d'utilisation",
     "legal_notice": "Mentions légales",
@@ -333,6 +334,41 @@
     "storage_available": "Disponible : %{spaceAvailable} Go",
     "storage_warning": "Le stockage est presque plein. Vous pouvez libérer de l'espace en supprimant les fichiers inutiles ou en vous abonnant pour obtenir de l'espace supplémentaire.",
     "see_offer": "Mettre à niveau le stockage"
+  },
+  "AiUsage": {
+    "title": "Utilisation de l'IA",
+    "load_error": "Une erreur s'est produite lors du chargement de votre utilisation de l'IA, merci de re-essayer plus tard.",
+    "retry": "Réessayer",
+    "not_counted": "Votre utilisation de l'IA n'est pas comptabilisée sur ce service.",
+    "windows": {
+      "session": "Session de 5 heures",
+      "week": "Cette semaine",
+      "month": "Ce mois-ci",
+      "year": "Cette année"
+    },
+    "session_idle": "Pas encore démarrée. Votre session démarrera à votre prochaine demande à l'IA.",
+    "resets_session": "Se réinitialise le %{date} à %{time}",
+    "resets_week": "Se réinitialise le %{date} à %{time}",
+    "resets_month": "Se réinitialise le %{date} à %{time}",
+    "resets_year": "Se renouvelle le %{date} à %{time}",
+    "breakdown_title": "Ce mois-ci par service",
+    "breakdown_hint": "Part de votre limite mensuelle utilisée par chaque service.",
+    "breakdown_envelope": "Les parts incluent ce que votre organisation a payé.",
+    "groups": {
+      "mail": "Mail",
+      "assistant": "Assistant",
+      "scribe": "Scribe",
+      "drive_indexing": "Indexation de Drive",
+      "chat_assistant": "L'assistant dans Chat",
+      "background": "Tâches en arrière-plan"
+    },
+    "alert_year_100": "Vous avez atteint votre limite d'utilisation de l'IA pour cette année. Les fonctions d'IA seront de nouveau disponibles le %{date} à %{time}.",
+    "alert_month_100": "Vous avez atteint votre limite d'utilisation de l'IA pour ce mois-ci. Les fonctions d'IA seront de nouveau disponibles le %{date} à %{time}.",
+    "alert_week_100": "Vous avez atteint votre limite d'utilisation de l'IA pour cette semaine. Les fonctions d'IA seront de nouveau disponibles le %{date} à %{time}.",
+    "alert_background_stopped": "Les tâches d'IA en arrière-plan, comme l'indexation de vos fichiers, sont suspendues jusqu'au %{date} à %{time}, car elles ont utilisé leur part de ce mois-ci.",
+    "alert_year_75": "Vous avez utilisé plus de 75 % de votre limite d'utilisation de l'IA pour cette année. Elle se renouvelle le %{date} à %{time}.",
+    "alert_month_75": "Vous avez utilisé plus de 75 % de votre limite d'utilisation de l'IA pour ce mois-ci. Elle se réinitialise le %{date} à %{time}.",
+    "alert_week_75": "Vous avez utilisé plus de 75 % de votre limite d'utilisation de l'IA pour cette semaine. Elle se réinitialise le %{date} à %{time}."
   },
   "SessionsView": {
     "title": "Historique de connexions web",

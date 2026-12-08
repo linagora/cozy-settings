@@ -131,6 +131,7 @@
     "secondary_used": "Đã sử dụng %{percent}%",
     "sessions": "Kết nối web",
     "storage": "Lưu trữ",
+    "ai_usage": "Mức sử dụng AI",
     "contact_support": "Liên hệ chúng tôi",
     "terms_of_service": "Điều khoản dịch vụ",
     "legal_notice": "Thông báo pháp lý",
@@ -333,6 +334,41 @@
     "storage_available": "Khả dụng: %{spaceAvailable} GB",
     "storage_warning": "Bộ nhớ gần đầy. Bạn có thể giải phóng không gian bằng cách xóa tệp không cần thiết hoặc đăng ký thêm dung lượng.",
     "see_offer": "Nâng cấp lưu trữ"
+  },
+  "AiUsage": {
+    "title": "Mức sử dụng AI",
+    "load_error": "Đã xảy ra lỗi khi tải mức sử dụng AI của bạn, vui lòng thử lại sau.",
+    "retry": "Thử lại",
+    "not_counted": "Mức sử dụng AI của bạn không được tính trên dịch vụ này.",
+    "windows": {
+      "session": "Phiên 5 giờ",
+      "week": "Tuần này",
+      "month": "Tháng này",
+      "year": "Năm nay"
+    },
+    "session_idle": "Chưa bắt đầu. Phiên của bạn sẽ bắt đầu với yêu cầu AI tiếp theo.",
+    "resets_session": "Đặt lại vào %{date} lúc %{time}",
+    "resets_week": "Đặt lại vào %{date} lúc %{time}",
+    "resets_month": "Đặt lại vào %{date} lúc %{time}",
+    "resets_year": "Gia hạn vào %{date} lúc %{time}",
+    "breakdown_title": "Tháng này theo dịch vụ",
+    "breakdown_hint": "Tỷ lệ hạn mức hằng tháng của bạn mà mỗi dịch vụ đã dùng.",
+    "breakdown_envelope": "Các tỷ lệ bao gồm phần do tổ chức của bạn chi trả.",
+    "groups": {
+      "mail": "Mail",
+      "assistant": "Trợ lý",
+      "scribe": "Scribe",
+      "drive_indexing": "Lập chỉ mục Drive",
+      "chat_assistant": "Trợ lý trong Chat",
+      "background": "Tác vụ nền"
+    },
+    "alert_year_100": "Bạn đã đạt giới hạn sử dụng AI của năm nay. Các tính năng AI sẽ khả dụng trở lại vào %{date} lúc %{time}.",
+    "alert_month_100": "Bạn đã đạt giới hạn sử dụng AI của tháng này. Các tính năng AI sẽ khả dụng trở lại vào %{date} lúc %{time}.",
+    "alert_week_100": "Bạn đã đạt giới hạn sử dụng AI của tuần này. Các tính năng AI sẽ khả dụng trở lại vào %{date} lúc %{time}.",
+    "alert_background_stopped": "Các tác vụ AI chạy nền, chẳng hạn lập chỉ mục tệp của bạn, bị tạm dừng đến %{date} lúc %{time} vì đã dùng hết phần của tháng này.",
+    "alert_year_75": "Bạn đã dùng hơn 75% giới hạn sử dụng AI của năm nay. Giới hạn được gia hạn vào %{date} lúc %{time}.",
+    "alert_month_75": "Bạn đã dùng hơn 75% giới hạn sử dụng AI của tháng này. Giới hạn được đặt lại vào %{date} lúc %{time}.",
+    "alert_week_75": "Bạn đã dùng hơn 75% giới hạn sử dụng AI của tuần này. Giới hạn được đặt lại vào %{date} lúc %{time}."
   },
   "SessionsView": {
     "title": "Lịch sử kết nối web",
