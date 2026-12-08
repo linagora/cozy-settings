@@ -32,7 +32,7 @@ Pull Requests
 Please keep in mind that:
 
 - Pull-Requests point to the `master` branch
-- You need to cover your code and feature by tests
+- Cover the non-trivial business logic of your feature by tests
 - You may add documentation in the `/docs` directory to explain your choices if needed
 - We recommend to use [task lists][checkbox] to explain steps / features in your Pull-Request description
 - you do _not_ need to build app to submit a PR
@@ -63,7 +63,7 @@ $ git checkout -b my-branch origin/master
 
 #### Step 3: Code
 
-Well, we think you know how to do that. Just be sure to follow the coding guidelines from the community ([standard JS][stdjs], comment the code, etc).
+Well, we think you know how to do that. Just be sure to follow the coding guidelines from the community ([standard JS][stdjs]).
 
 #### Step 4: Test
 
@@ -101,7 +101,7 @@ Alternatively, you can use [hub] to open the pull request from your terminal:
 $ git pull-request -b master -m "My PR message" -o
 ```
 
-Pull requests are usually reviewed within a few days. If there are comments to address, apply your changes in a separate commit and push that to your branch. Post a comment in the pull request afterwards; GitHub doesn't send out notifications when you add commits.
+Pull requests are usually reviewed within a few days. If there are comments to address, fold your changes into the commits they belong to and force-push with `--force-with-lease`. Post a comment in the pull request afterwards; GitHub doesn't send out notifications when you add commits.
 
 
 Writing documentation
