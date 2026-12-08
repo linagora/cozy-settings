@@ -8,6 +8,7 @@ import Buttons from 'cozy-ui/transpiled/react/Buttons'
 import List from 'cozy-ui/transpiled/react/List'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 
+import AppAccountPhoneSetup from '@/components/AppAccounts/AppAccountPhoneSetup'
 import AppAccountsServers from '@/components/AppAccounts/AppAccountsServers'
 import CopyableField from '@/components/AppAccounts/CopyableField'
 
@@ -40,6 +41,7 @@ const AppAccountCredentials = ({ credentials, onFinish }) => {
         </List>
       </Box>
       <AppAccountsServers />
+      <AppAccountPhoneSetup credentials={credentials} />
       <div className="u-flex u-flex-justify-end u-mt-1-half">
         <Buttons
           label={t('AppAccounts.credentials.finish')}
