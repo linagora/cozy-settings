@@ -4783,7 +4783,7 @@ __metadata:
     cozy-realtime: "npm:^5.9.4"
     cozy-search: "npm:^4.1.0"
     cozy-stack-client: "npm:^62.5.0"
-    cozy-ui: "npm:^147.0.0"
+    cozy-ui: "npm:^148.0.0"
     cozy-ui-plus: "npm:^15.0.0"
     identity-obj-proxy: "npm:^3.0.0"
     jest: "npm:^30.0.0"
@@ -4855,9 +4855,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-ui@npm:^147.0.0":
-  version: 147.0.0
-  resolution: "cozy-ui@npm:147.0.0"
+"cozy-ui@npm:^148.0.0":
+  version: 148.0.0
+  resolution: "cozy-ui@npm:148.0.0"
   dependencies:
     "@babel/runtime": "npm:^7.3.4"
     "@date-io/date-fns": "npm:1"
@@ -4893,7 +4893,7 @@ __metadata:
     twake-i18n: ">=0.3.0"
   bin:
     rsg-screenshots: scripts/screenshots.js
-  checksum: 10c0/340c50ff564f50a490c230a4f93f1dcefe35d8f93766b7120bd691cf09cc970d9f2ddbf3a0b876628148f07031146b8bb4b7b9ebac1fc557275ef771d33a6858
+  checksum: 10c0/b826a8cb45b12eeeb115a6a7779f5c07c39c13c94289905b9dfe8b89e8358551c7277ec1fe8cb1a92f53884b84d5d1c298610993dd0f0247e424f6fe8d194aca
   languageName: node
   linkType: hard
 

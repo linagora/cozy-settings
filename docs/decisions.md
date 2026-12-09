@@ -64,3 +64,10 @@ Append only: add new entries at the end, never edit past ones.
 - Decided by: Julien Ficheux, decision 5 of [#935](https://github.com/linagora/cozy-settings/issues/935).
 - Why: Twake Sync opens `davx5://` login links as they are, so the stack only needs to serve the iOS profile.
 - Scope: desktop and mobile, application account creation.
+
+## 2026-12-07, [UX] The contrast theme is labelled "High contrast mode"
+
+- Decision: Appearance lists the `contrast` theme as "High contrast mode", between "Dark mode" and "Dynamic", in all seven languages (French: "Mode Contraste élevé").
+- Decided by: the agent in a session with Camille Moussu, to be confirmed by design; the wording follows the "High contrast" label of twake-contacts-frontend.
+- Why: the same theme gets the same name across the Twake apps, in the form of the other options of the list.
+- Scope: desktop and mobile, Appearance page.
