@@ -51,6 +51,6 @@ module.exports = {
     __TARGET__: 'browser',
     cozy: {}
   },
-  testEnvironment: 'jsdom',
+  testEnvironment: '<rootDir>/test/jestLib/jsdomEnvironment.js',
   resolver: '<rootDir>/test/jestLib/resolver.js'
 }
