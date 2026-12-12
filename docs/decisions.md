@@ -64,3 +64,17 @@ Append only: add new entries at the end, never edit past ones.
 - Decided by: Julien Ficheux, decision 5 of [#935](https://github.com/linagora/cozy-settings/issues/935).
 - Why: Twake Sync opens `davx5://` login links as they are, so the stack only needs to serve the iOS profile.
 - Scope: desktop and mobile, application account creation.
+
+## 2026-12-11, [Architecture] Build and test on Node 24
+
+- Decision: `.nvmrc` is 24, and the CI reads it, so installs, lint, tests and the build run on Node 24.
+- Decided by: Quentin Valmori (CTO), 2026-12-11.
+- Why: jsdom 30 and later require Node ^22.22.2 || ^24.15.0.
+- Scope: development and CI.
+
+## 2026-12-11, [Architecture] Run the tests on jsdom 31
+
+- Decision: Jest runs on jsdom 31 through a project environment (`test/jestLib/jsdomEnvironment.js`) built on `@jest/environment-jsdom-abstract`, instead of `jest-environment-jsdom`, which ships jsdom 26.
+- Decided by: Quentin Valmori (CTO), 2026-12-11.
+- Why: jsdom 31 is faster and more faithful than jsdom 26.
+- Scope: tests.
