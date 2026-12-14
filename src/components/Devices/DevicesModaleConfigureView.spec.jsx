@@ -17,8 +17,11 @@ import AppLike from '@/test/AppLike'
 
 jest.mock('cozy-ui/transpiled/react/Collapse', () => {
   // Make sure the Collapse transition renders instantly so its children appear
-  // in the rendered test DOM.
-  const FakeCollapse = ({ children }) => <>{children}</>
+  // in the rendered test DOM. They stay in the list the tree item asks for:
+  // React warns about an item right inside an item, with a costly stack.
+  const FakeCollapse = ({ children, component: Component, role }) => (
+    <Component role={role}>{children}</Component>
+  )
   return FakeCollapse
 })
 
