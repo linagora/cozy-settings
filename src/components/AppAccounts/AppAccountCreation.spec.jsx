@@ -16,7 +16,8 @@ jest.mock('@/hooks/useHasPassword', () => ({
 }))
 
 const setup = path => {
-  window.location.hash = `#${path}`
+  // Not `location.hash`: its `popstate` comes later, in the middle of the test
+  window.history.replaceState(null, '', `#${path}`)
 
   render(
     <AppLike>
