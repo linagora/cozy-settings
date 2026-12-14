@@ -21,7 +21,24 @@ jest.mock('./domUtils', () => ({
   getStackToken: () => 'fake-token'
 }))
 
+// The state of a job is asked for every second
+const JOB_POLLING_MS = 1000
+
 describe('send email', () => {
+  beforeEach(() => {
+    jest.useFakeTimers()
+  })
+
+  afterEach(() => {
+    jest.useRealTimers()
+  })
+
+  // Lets the jobs of `emailCount` emails finish, without waiting for the clock
+  const waitForJobs = async (sending, emailCount = 1) => {
+    await jest.advanceTimersByTimeAsync(emailCount * JOB_POLLING_MS)
+    return sending
+  }
+
   const setup = () => {
     const client = createMockClient({
       uri: 'http://cozy.tools:8080'
@@ -70,7 +87,7 @@ describe('send email', () => {
     const { client } = setup()
     const mockJobCollection = setupJobCollection(client)
 
-    await sendDeleteAccountReasonEmail(client, 'subject', '')
+    await waitForJobs(sendDeleteAccountReasonEmail(client, 'subject', ''))
 
     expectFallbackBody(mockJobCollection)
   })
@@ -79,7 +96,7 @@ describe('send email', () => {
     const { client } = setup()
     const mockJobCollection = setupJobCollection(client)
 
-    await sendDeleteAccountByEmailOnlyEmail(client, 'subject', '')
+    await waitForJobs(sendDeleteAccountByEmailOnlyEmail(client, 'subject', ''))
 
     expectFallbackBody(mockJobCollection)
   })
@@ -111,10 +128,13 @@ describe('send email', () => {
 
     const t = key => key
     const message = 'Test'
-    await store.dispatch(sendMessageToSupport(client, message, t))
-
     // Two jobs are created, one to send the email to the support and one
     // to acknowledge the support request to the user
+    await waitForJobs(
+      store.dispatch(sendMessageToSupport(client, message, t)),
+      2
+    )
+
     expect(mockJobCollection.create).toHaveBeenCalledTimes(2)
   })
 })
