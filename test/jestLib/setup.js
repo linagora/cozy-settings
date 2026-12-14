@@ -1,5 +1,3 @@
-require('@babel/polyfill')
-
 import '@testing-library/jest-dom'
 
 process.env.USE_REACT = true
