@@ -1,4 +1,5 @@
 export const routes = {
+  aiUsage: '/ai-usage',
   appAccounts: '/app-accounts',
   appAccountsServers: '/app-accounts/servers',
   appAccountsCreation: '/app-accounts/new',

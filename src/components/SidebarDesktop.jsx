@@ -1,5 +1,6 @@
 /* eslint-disable react-hooks/static-components */
 import {
+  Ai,
   Cloud,
   CloudSync,
   ContractPermissions,
@@ -37,6 +38,9 @@ import Nav, {
 import Sidebar from 'cozy-ui/transpiled/react/Sidebar'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 
+import { useAiUsage } from '@/components/AiUsage/AiUsageProvider'
+import { isAiUsageEnabled } from '@/components/AiUsage/config'
+import { getMonthPercent } from '@/components/AiUsage/percent'
 import { isAppAccountsPageEnabled } from '@/components/AppAccounts/helpers'
 import { usePremium } from '@/components/Premium/PremiumProvider'
 import { routes } from '@/constants/routes'
@@ -54,6 +58,8 @@ export const SidebarDesktop = () => {
   const percent = isLoaded
     ? makeDiskInfos(diskUsage.data.used, diskUsage.data.quota).percentUsage
     : ''
+  const { state: aiUsage } = useAiUsage()
+  const aiUsagePercent = getMonthPercent(aiUsage)
 
   return (
     <Sidebar style={{ width: 360 }}>
@@ -122,6 +128,25 @@ export const SidebarDesktop = () => {
             )}
           </NavLink>
         </NavItem>
+        {isAiUsageEnabled() && (
+          <NavItem>
+            <NavLink to={routes.aiUsage}>
+              <NavIcon icon={Ai} />
+              <NavText className="u-flex-grow-1">{t('Nav.ai_usage')}</NavText>
+              {aiUsagePercent !== null && (
+                <NavText>
+                  <Typography
+                    className="u-mr-half"
+                    variant="body2"
+                    color="textSecondary"
+                  >
+                    {t('Nav.secondary_used', { percent: aiUsagePercent })}
+                  </Typography>
+                </NavText>
+              )}
+            </NavLink>
+          </NavItem>
+        )}
 
         {flag('settings.migration.enabled') && (
           <NavItem>

@@ -7,6 +7,8 @@ import flag from 'cozy-flags'
 import { SearchDialog } from 'cozy-search'
 import useBreakpoints from 'cozy-ui/transpiled/react/providers/Breakpoints'
 
+import { AiUsage } from '@/components/AiUsage/AiUsage'
+import { isAiUsageEnabled } from '@/components/AiUsage/config'
 import AppAccountCreation from '@/components/AppAccounts/AppAccountCreation'
 import AppAccounts from '@/components/AppAccounts/AppAccounts'
 import { isAppAccountsPageEnabled } from '@/components/AppAccounts/helpers'
@@ -68,6 +70,9 @@ const AppRouter = () => {
         </>
       )}
       <Route path="/storage" element={<Storage />} />
+      {isAiUsageEnabled() && (
+        <Route path={routes.aiUsage} element={<AiUsage />} />
+      )}
       <Route path={routes.lockScreen} element={<LockScreen />} />
       <Route path="/permissions/:page" element={<PermissionsTab />} />
       <Route

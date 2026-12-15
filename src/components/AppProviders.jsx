@@ -15,6 +15,7 @@ import {
 } from 'cozy-ui/transpiled/react/styles'
 import CozyTheme from 'cozy-ui-plus/dist/providers/CozyTheme'
 
+import { AiUsageProvider } from '@/components/AiUsage/AiUsageProvider'
 import { PremiumProvider } from '@/components/Premium/PremiumProvider'
 import { ROUTER_FUTURE_FLAGS } from '@/constants/router'
 import { FILES_DOCTYPE, CONTACTS_DOCTYPE, APPS_DOCTYPE } from '@/doctypes'
@@ -59,7 +60,7 @@ const AppProviders = ({ client, store, children }) => {
                       <BarProvider>
                         <PremiumProvider>
                           <HashRouter future={ROUTER_FUTURE_FLAGS}>
-                            {children}
+                            <AiUsageProvider>{children}</AiUsageProvider>
                           </HashRouter>
                         </PremiumProvider>
                       </BarProvider>
