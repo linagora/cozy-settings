@@ -4720,7 +4720,7 @@ __metadata:
     cozy-realtime: "npm:^5.9.4"
     cozy-search: "npm:^4.1.0"
     cozy-stack-client: "npm:^62.5.0"
-    cozy-ui: "npm:^148.0.0"
+    cozy-ui: "npm:^148.0.2"
     cozy-ui-plus: "npm:^15.0.0"
     identity-obj-proxy: "npm:^3.0.0"
     jest: "npm:^30.0.0"
@@ -4791,9 +4791,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-ui@npm:^148.0.0":
-  version: 148.0.0
-  resolution: "cozy-ui@npm:148.0.0"
+"cozy-ui@npm:^148.0.2":
+  version: 148.0.2
+  resolution: "cozy-ui@npm:148.0.2"
   dependencies:
     "@babel/runtime": "npm:^7.3.4"
     "@date-io/date-fns": "npm:1"
@@ -4805,7 +4805,7 @@ __metadata:
     date-fns: "npm:2.30.0"
     hammerjs: "npm:^2.0.8"
     intersection-observer: "npm:0.11.0"
-    mui-bottom-sheet: "git+https://github.com/cozy/mui-bottom-sheet.git#v1.0.12"
+    mui-bottom-sheet: "https://github.com/cozy/mui-bottom-sheet/archive/5205dae049fdf37f4bc27e5b5dc8c4746c387c90.tar.gz"
     node-polyglot: "npm:^2.5.0"
     normalize.css: "npm:^8.0.0"
     patch-package: "npm:^8.0.0"
@@ -4829,7 +4829,7 @@ __metadata:
     twake-i18n: ">=0.3.0"
   bin:
     rsg-screenshots: scripts/screenshots.js
-  checksum: 10c0/b826a8cb45b12eeeb115a6a7779f5c07c39c13c94289905b9dfe8b89e8358551c7277ec1fe8cb1a92f53884b84d5d1c298610993dd0f0247e424f6fe8d194aca
+  checksum: 10c0/ad6beb1bb9335de3b824eb90cb64d796533f6f804f7ce56cfb1e182075248cb18bc8d12549df5b3849bd75ed08ebd0a4a6dcb6254b042edc64947d7f1b782ab4
   languageName: node
   linkType: hard
 
@@ -8128,9 +8128,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mui-bottom-sheet@git+https://github.com/cozy/mui-bottom-sheet.git#v1.0.12":
+"mui-bottom-sheet@https://github.com/cozy/mui-bottom-sheet/archive/5205dae049fdf37f4bc27e5b5dc8c4746c387c90.tar.gz":
   version: 1.0.10
-  resolution: "mui-bottom-sheet@https://github.com/cozy/mui-bottom-sheet.git#commit=5205dae049fdf37f4bc27e5b5dc8c4746c387c90"
+  resolution: "mui-bottom-sheet@https://github.com/cozy/mui-bottom-sheet/archive/5205dae049fdf37f4bc27e5b5dc8c4746c387c90.tar.gz"
   dependencies:
     "@juggle/resize-observer": "npm:^3.1.3"
     react-spring: "npm:9.7.5"
@@ -8138,7 +8138,7 @@ __metadata:
     react-use-measure: "npm:^2.0.0"
   peerDependencies:
     react: ">=16"
-  checksum: 10c0/1fe162028d0ac99ed1a34383ea873d1c89e79a131f8cba6ffcb2bb9369e6614a456faaebc08ea9db5f2c299130d69dc459bf28eed472301fcbd923edd3068f9a
+  checksum: 10c0/291b4e12d450946530b9c08054c4a81f948695aae92e48f097cdff47394f7eded9132d158af0451cbcf0021bf7e33a7b12f6f5a32f6dc8cf2bc209887a15fc7b
   languageName: node
   linkType: hard
 
