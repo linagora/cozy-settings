@@ -14,7 +14,10 @@ export const MenuList = ({ title, children }: MenuListProps): JSX.Element => (
     {Array.isArray(children)
       ? children
           .filter(
-            child => isValidElement(child) && child.type(child.props) !== null
+            child =>
+              isValidElement(child) &&
+              (child.type as (props: unknown) => ReactNode)(child.props) !==
+                null
           )
           .map((child, index, array) => (
             <React.Fragment key={index}>

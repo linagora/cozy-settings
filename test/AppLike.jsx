@@ -21,6 +21,9 @@ export const TestI18n = ({ children }) => {
 
 const defaultClient = new CozyClient()
 
+/**
+ * @param {{ children: React.ReactNode, client?: CozyClient }} props
+ */
 const AppLike = ({ children, client }) => {
   return (
     <WebviewIntentProvider>

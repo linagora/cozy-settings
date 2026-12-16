@@ -20,6 +20,9 @@ const BarContainer = ({ children }) => {
   return <div style={barTitleStyle}>{children}</div>
 }
 
+/**
+ * @param {{ children: React.ReactNode, backButtonPath?: string, [prop: string]: any }} props
+ */
 const PageTitle = ({ children, backButtonPath, ...rest }) => {
   const isRoot = useMatch('/menu')
   const navigate = useNavigate()
