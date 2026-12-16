@@ -1,4 +1,4 @@
-import { Icon, Openwith } from '@linagora/twake-icons'
+import { Icon, Openwith, type IconProps } from '@linagora/twake-icons'
 import React from 'react'
 
 import ListItem from 'cozy-ui/transpiled/react/ListItem'
@@ -7,7 +7,7 @@ import ListItemText from 'cozy-ui/transpiled/react/ListItemText'
 
 interface MenuItemAnchorProps {
   href: string
-  icon: () => JSX.Element
+  icon: IconProps['icon']
   primary: string
   secondary?: string
   target?: string

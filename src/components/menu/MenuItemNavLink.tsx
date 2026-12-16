@@ -1,4 +1,4 @@
-import { Icon, Right } from '@linagora/twake-icons'
+import { Icon, Right, type IconProps } from '@linagora/twake-icons'
 import React, { useMemo, forwardRef } from 'react'
 import { NavLink } from 'react-router-dom'
 
@@ -9,7 +9,7 @@ import useBreakpoints from 'cozy-ui/transpiled/react/providers/Breakpoints'
 
 interface MenuItemNavLinkProps {
   beforeEnd?: React.ReactNode
-  icon: () => JSX.Element
+  icon: IconProps['icon']
   primary: string
   secondary?: string
   to: string
