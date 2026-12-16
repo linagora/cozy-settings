@@ -21,7 +21,6 @@ const PermissionDetails: FunctionComponent = () => {
       <PermissionDetailsModal
         slug={slug}
         permissionType={permissionType}
-        // @ts-expect-error unsafe assignment
         // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-call
         appName={getAppDisplayName(result.data)}
       />

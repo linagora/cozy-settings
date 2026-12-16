@@ -10,7 +10,7 @@ interface useAppsOrKonnectorsBySlugReturns {
 }
 
 const useAppsOrKonnectorsBySlug = (
-  slugName: string
+  slugName: string | undefined
 ): useAppsOrKonnectorsBySlugReturns => {
   const appsQuery = buildAppsQueryBySlug(slugName)
   const konnectorsQuery = buildKonnectorsQueryBySlug(slugName)

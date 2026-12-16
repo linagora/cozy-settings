@@ -58,6 +58,7 @@ declare module 'cozy-ui/transpiled/react/Icons/*' {
 declare module 'twake-i18n' {
   export function useI18n(): {
     t: (key: string, vars?: Record<string, unknown>) => string
+    f: (date: Date | string, format: string) => string
   }
 }
 

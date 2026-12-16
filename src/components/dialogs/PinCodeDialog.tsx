@@ -127,6 +127,7 @@ export const PinCodeDialog = ({
             onChange={handleChange}
             value={flowStep === 'initial' ? initialValue : confirmValue}
           >
+            {/* @ts-expect-error The typings are the ones of react-input-mask 3; version 2 takes a function */}
             {(): JSX.Element => (
               <TextField
                 inputRef={inputRef}
