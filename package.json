@@ -43,12 +43,13 @@
     "@types/ua-parser-js": "0.7.37",
     "core-js": "^3.50.0",
     "cozy-app-publish": "^0.44.3",
+    "cozy-tsconfig": "^3.0.0",
     "jest": "^30.0.0",
     "jsdom": "^31.2.0",
     "rsbuild-config-cozy-app": "^0.10.0",
     "rslint-config-cozy-app": "^0.2.0",
     "rstack": "0.8.5",
-    "typescript": "5.5.2"
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "@linagora/twake-icons": "^3.4.0",
