@@ -4,9 +4,9 @@
   "main": "src/index.jsx",
   "scripts": {
     "tx": "tx pull --all || true",
-    "lint": "rs lint src test && rs fmt --check '{src,test}/**/*.{js,jsx,ts,tsx}'",
+    "lint": "rs lint --type-check src test && rs fmt --check '{src,test}/**/*.{js,jsx,ts,tsx}'",
     "fmt": "rs fmt '{src,test}/**/*.{js,jsx,ts,tsx}'",
-    "lint:js": "rs lint src test",
+    "lint:js": "rs lint --type-check src test",
     "lint:fmt": "rs fmt --check '{src,test}/**/*.{js,jsx,ts,tsx}'",
     "build": "rsbuild build",
     "watch": "rsbuild build --watch --mode development",
