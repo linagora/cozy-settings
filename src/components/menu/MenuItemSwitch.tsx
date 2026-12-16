@@ -1,4 +1,4 @@
-import { Icon } from '@linagora/twake-icons'
+import { Icon, type IconProps } from '@linagora/twake-icons'
 import React from 'react'
 
 import ListItem from 'cozy-ui/transpiled/react/ListItem'
@@ -9,7 +9,7 @@ import Switch from 'cozy-ui/transpiled/react/Switch'
 interface MenuItemSwitchProps {
   checked?: boolean
   disabled?: boolean
-  icon: () => JSX.Element
+  icon: IconProps['icon']
   onChange?: (event: React.ChangeEvent<HTMLInputElement>) => void
   onClick?: (event: React.MouseEvent<HTMLDivElement>) => void
   primary: string
