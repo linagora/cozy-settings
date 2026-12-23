@@ -331,6 +331,7 @@
     "storage_title": "Verfügbarer Speicherplatz in Twake Workplace",
     "storage_used": "%{humanDiskUsage} GB",
     "storage_total": " von %{humanDiskQuota} GB belegt",
+    "storage_total_no_limit": " belegt",
     "storage_available": "Verfügbar: %{spaceAvailable} GB",
     "storage_warning": "Der Speicherplatz ist fast voll. Sie können Platz schaffen, indem Sie nicht benötigte Dateien löschen oder mehr Speicherplatz abonnieren.",
     "see_offer": "Speicherplatz erweitern"

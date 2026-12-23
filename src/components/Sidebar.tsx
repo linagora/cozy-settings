@@ -18,7 +18,6 @@ import React from 'react'
 import { useI18n } from 'twake-i18n'
 
 import { useInstanceInfo } from 'cozy-client'
-import { makeDiskInfos } from 'cozy-client/dist/models/instance'
 import { isFlagshipApp } from 'cozy-device-helper'
 import flag from 'cozy-flags'
 import Typography from 'cozy-ui/transpiled/react/Typography'
@@ -40,12 +39,10 @@ export const Sidebar = (): JSX.Element => {
 
   const { t } = useI18n()
 
-  const { isLoaded, instance, diskUsage } = useInstanceInfo()
+  const { isLoaded, instance, storage } = useInstanceInfo()
   const helpLink = useHelpLink()
 
-  const percent = isLoaded
-    ? makeDiskInfos(diskUsage.data.used, diskUsage.data.quota).percentUsage
-    : ''
+  const percent = isLoaded ? storage.percentUsage : ''
 
   return (
     <nav role="navigation" className={styles.Sidebar}>

@@ -331,6 +331,7 @@
     "storage_title": "Không gian khả dụng trong Twake Workplace",
     "storage_used": "%{humanDiskUsage} GB",
     "storage_total": " trong tổng số %{humanDiskQuota} GB đã sử dụng",
+    "storage_total_no_limit": " đã sử dụng",
     "storage_available": "Khả dụng: %{spaceAvailable} GB",
     "storage_warning": "Bộ nhớ gần đầy. Bạn có thể giải phóng không gian bằng cách xóa tệp không cần thiết hoặc đăng ký thêm dung lượng.",
     "see_offer": "Nâng cấp lưu trữ"
