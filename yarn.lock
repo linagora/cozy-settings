@@ -3732,7 +3732,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"array.prototype.foreach@npm:^1.0.0, array.prototype.foreach@npm:^1.0.2":
+"array.prototype.foreach@npm:^1.0.2":
   version: 1.0.5
   resolution: "array.prototype.foreach@npm:1.0.5"
   dependencies:
@@ -4573,9 +4573,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-bar@npm:^38.2.0":
-  version: 38.2.0
-  resolution: "cozy-bar@npm:38.2.0"
+"cozy-bar@npm:^38.3.0":
+  version: 38.3.0
+  resolution: "cozy-bar@npm:38.3.0"
   dependencies:
     classnames: "npm:^2.5.1"
     prop-types: "npm:15.7.2"
@@ -4595,27 +4595,27 @@ __metadata:
     react-dom: ^16 || ^17 || ^18
     react-router-dom: ">=6.14.2"
     twake-i18n: ">=0.3.0"
-  checksum: 10c0/6d63ecb5e0d1afcf5b7adc4daa14686f64a6a393db3448ac1ab5fcbd3e8f96eba30c9b88c1a42889c93c44ef5508ab42eb7ecc76c217518c30ea7f976e851d1e
+  checksum: 10c0/54c30302b1860259c558b8af8b30861ec9a9b192cf34abb5192d48163ea295a54379702c6a4cd6d045b3bcc49e890fd7068e569f1983e556774ab84cb45f3542
   languageName: node
   linkType: hard
 
-"cozy-client@npm:^62.5.0":
-  version: 62.5.0
-  resolution: "cozy-client@npm:62.5.0"
+"cozy-client@npm:^65.2.0":
+  version: 65.2.0
+  resolution: "cozy-client@npm:65.2.0"
   dependencies:
     "@cozy/minilog": "npm:1.0.0"
     "@fastify/deepmerge": "npm:^2.0.2"
     "@types/jest": "npm:^26.0.20"
     "@types/lodash": "npm:^4.14.170"
     btoa: "npm:^1.2.1"
-    cozy-stack-client: "npm:^62.5.0"
+    cozy-stack-client: "npm:^65.0.0"
     date-fns: "npm:^2.30.0"
     fast-deep-equal: "npm:^3.1.3"
     json-stable-stringify: "npm:^1.0.1"
     lodash: "npm:^4.18.1"
     microee: "npm:^0.0.6"
     node-fetch: "npm:^2.6.7"
-    node-polyglot: "npm:2.4.2"
+    node-polyglot: "npm:2.6.0"
     open: "npm:7.4.2"
     prop-types: "npm:^15.6.2"
     react-redux: "npm:^7.2.0"
@@ -4643,7 +4643,7 @@ __metadata:
       optional: true
     react-native-ios11-devicecheck:
       optional: true
-  checksum: 10c0/8bb9b542199cc37756ba8a0141889a931e81bfe4cd0988de2a9c5b95bc66608abaf51a44b3cd03824e364049460a348958f73561dca59a6fde524ca8d2967bcd
+  checksum: 10c0/429ec0708a523bb075f0c1334eec683be04d04629ef5a12a4a50585c9c27f1f620e821a5e2b8af13b455e62a16d0d42292bebd5d085479b254c04fb9a7e04100
   languageName: node
   linkType: hard
 
@@ -4848,8 +4848,8 @@ __metadata:
     classnames: "npm:2.3.1"
     core-js: "npm:^3.50.0"
     cozy-app-publish: "npm:^0.44.3"
-    cozy-bar: "npm:^38.2.0"
-    cozy-client: "npm:^62.5.0"
+    cozy-bar: "npm:^38.3.0"
+    cozy-client: "npm:^65.2.0"
     cozy-dataproxy-lib: "npm:^5.0.0"
     cozy-device-helper: "npm:^4.0.3"
     cozy-devtools: "npm:^4.0.0"
@@ -4859,7 +4859,7 @@ __metadata:
     cozy-keys-lib: "npm:^7.1.1"
     cozy-realtime: "npm:^5.9.4"
     cozy-search: "npm:^4.1.0"
-    cozy-stack-client: "npm:^62.5.0"
+    cozy-stack-client: "npm:^65.0.0"
     cozy-tsconfig: "npm:^3.0.0"
     cozy-ui: "npm:^148.0.2"
     cozy-ui-plus: "npm:^15.0.0"
@@ -4888,9 +4888,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"cozy-stack-client@npm:^62.5.0":
-  version: 62.5.0
-  resolution: "cozy-stack-client@npm:62.5.0"
+"cozy-stack-client@npm:^65.0.0":
+  version: 65.0.0
+  resolution: "cozy-stack-client@npm:65.0.0"
   dependencies:
     detect-node: "npm:^2.0.4"
     lodash: "npm:^4.18.1"
@@ -4898,7 +4898,7 @@ __metadata:
     qs: "npm:^6.16.1"
   peerDependencies:
     cozy-flags: ">2.8.6"
-  checksum: 10c0/f40c542c963831bb226432f2b8abc716f00e3163e56b7c82ec984590a6f167f1f98fb1b3d647fba726a055cf8890be8a4c0421bb4c826fd9d6bf7642fcab6466
+  checksum: 10c0/dbdb484e315c5e6712036157f10f46525ec110db305a14ddc4fdc4bda44b4b8044988f86342146d5f62309c62c20543595e5a63290f9c732c36a0e3959eaa685
   languageName: node
   linkType: hard
 
@@ -8383,20 +8383,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-polyglot@npm:2.4.2":
-  version: 2.4.2
-  resolution: "node-polyglot@npm:2.4.2"
-  dependencies:
-    array.prototype.foreach: "npm:^1.0.0"
-    has: "npm:^1.0.3"
-    object.entries: "npm:^1.1.4"
-    string.prototype.trim: "npm:^1.2.4"
-    warning: "npm:^4.0.3"
-  checksum: 10c0/2954454d31f32db447061434cb8350be8fadc30ea0f3a1d8557f656db64fcdf68cdc204e7371de37178ac7ab26d74bacb46fa699275e4b98b445baa8916ebe2c
-  languageName: node
-  linkType: hard
-
-"node-polyglot@npm:^2.4.0":
+"node-polyglot@npm:2.6.0, node-polyglot@npm:^2.4.0":
   version: 2.6.0
   resolution: "node-polyglot@npm:2.6.0"
   dependencies:
@@ -8522,7 +8509,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"object.entries@npm:^1.1.4, object.entries@npm:^1.1.5":
+"object.entries@npm:^1.1.5":
   version: 1.1.7
   resolution: "object.entries@npm:1.1.7"
   dependencies:
@@ -10344,7 +10331,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"string.prototype.trim@npm:^1.2.4, string.prototype.trim@npm:^1.2.6, string.prototype.trim@npm:^1.2.8":
+"string.prototype.trim@npm:^1.2.6, string.prototype.trim@npm:^1.2.8":
   version: 1.2.8
   resolution: "string.prototype.trim@npm:1.2.8"
   dependencies:
