@@ -22,7 +22,6 @@ import { NavLink as RouterLink } from 'react-router-dom'
 import { useI18n } from 'twake-i18n'
 
 import { useInstanceInfo } from 'cozy-client'
-import { makeDiskInfos } from 'cozy-client/dist/models/instance'
 import { isFlagshipApp } from 'cozy-device-helper'
 import flag from 'cozy-flags'
 import ListItem from 'cozy-ui/transpiled/react/ListItem'
@@ -46,14 +45,12 @@ import { useLogout } from '@/hooks/useLogout'
 export const SidebarDesktop = () => {
   const { t } = useI18n()
   const logout = useLogout()
-  const { isLoaded, instance, diskUsage } = useInstanceInfo()
+  const { isLoaded, instance, storage } = useInstanceInfo()
   const helpLink = useHelpLink()
   const { canOpenPremiumLink, premiumLink } = usePremium()
 
   const NavLink = genNavLinkForV6(RouterLink)
-  const percent = isLoaded
-    ? makeDiskInfos(diskUsage.data.used, diskUsage.data.quota).percentUsage
-    : ''
+  const percent = isLoaded ? storage.percentUsage : ''
 
   return (
     <Sidebar style={{ width: 360 }}>

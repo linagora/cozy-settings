@@ -27,7 +27,7 @@ jest.mock('cozy-client', () => ({
   useInstanceInfo: jest.fn(() => ({
     isLoaded: true,
     instance: { data: {} },
-    diskUsage: { data: { used: 100, quota: 200 } }
+    storage: { percentUsage: '50' }
   }))
 }))
 

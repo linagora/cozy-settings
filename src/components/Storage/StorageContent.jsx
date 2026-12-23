@@ -3,7 +3,6 @@ import React from 'react'
 import { useI18n } from 'twake-i18n'
 
 import { useInstanceInfo } from 'cozy-client'
-import { makeDiskInfos } from 'cozy-client/dist/models/instance'
 import Alert from 'cozy-ui/transpiled/react/Alert'
 import Avatar from 'cozy-ui/transpiled/react/Avatar'
 import Box from 'cozy-ui/transpiled/react/Box'
@@ -16,12 +15,10 @@ import { PremiumLink } from '@/components/Premium/PremiumLink'
 const StorageContent = () => {
   const { isMobile } = useBreakpoints()
   const { t } = useI18n()
-  const { diskUsage } = useInstanceInfo()
-
-  const { humanDiskUsage, humanDiskQuota, percentUsage } = makeDiskInfos(
-    diskUsage.data?.used,
-    diskUsage.data?.quota
-  )
+  const { storage } = useInstanceInfo()
+  const { humanDiskUsage, humanDiskQuota, humanSpaceAvailable, percentUsage } =
+    storage
+  const hasLimit = humanDiskQuota !== undefined
   const showQuotaAlert = parseInt(percentUsage) > 75
 
   return (
@@ -44,20 +41,26 @@ const StorageContent = () => {
             {t('StorageView.storage_used', { humanDiskUsage })}
           </Typography>
           <Typography display="inline">
-            {t('StorageView.storage_total', { humanDiskQuota })}
+            {hasLimit
+              ? t('StorageView.storage_total', { humanDiskQuota })
+              : t('StorageView.storage_total_no_limit')}
           </Typography>
         </div>
-        <Typography display="inline">
-          {t('StorageView.storage_available', {
-            spaceAvailable: humanDiskQuota - humanDiskUsage
-          })}
-        </Typography>
+        {hasLimit && (
+          <Typography display="inline">
+            {t('StorageView.storage_available', {
+              spaceAvailable: humanSpaceAvailable
+            })}
+          </Typography>
+        )}
       </Box>
-      <LinearProgress
-        className="u-mv-half u-w-100 u-h-half u-bdrs-6"
-        variant="determinate"
-        value={parseInt(percentUsage)}
-      />
+      {hasLimit && (
+        <LinearProgress
+          className="u-mv-half u-w-100 u-h-half u-bdrs-6"
+          variant="determinate"
+          value={Math.min(parseInt(percentUsage), 100)}
+        />
+      )}
 
       {showQuotaAlert && (
         <Alert className="u-mt-half" severity="warning">

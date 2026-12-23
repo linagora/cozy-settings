@@ -331,6 +331,7 @@
     "storage_title": "Доступное место в Twake Workplace",
     "storage_used": "%{humanDiskUsage} ГБ",
     "storage_total": " из %{humanDiskQuota} ГБ использовано",
+    "storage_total_no_limit": " использовано",
     "storage_available": "Доступно: %{spaceAvailable} ГБ",
     "storage_warning": "Хранилище почти заполнено. Вы можете освободить место, удалив ненужные файлы, или увеличить объём хранилища.",
     "see_offer": "Увеличить объем"
